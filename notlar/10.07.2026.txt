@@ -1,0 +1,1507 @@
+Soru Kurma — Gerçek hayat yöntemi
+Soru sorarken şunu düşün: ne öğrenmek istiyorum?
+
+BİRİNİ TANIMAK İSTİYORSUN
+Karşındaki kişinin durumunu/özelliğini soruyorsun → to be kullan:
+
+Yorgun musun? → Are you tired?
+Mutlu mısın? → Are you happy?
+Developer mısın? → Are you a developer?
+O kim? → Who is he?
+Nereli? → Where is he from?
+
+Trick: Türkçe'de "mısın, mıdır, misin" varsa → is/are başa gelir.
+
+BİRİNİN BİR ŞEY YAPIP YAPMADIĞINI SORUYORSUN
+Bir eylem soruyorsun → do/does kullan:
+
+Oyun oynuyor musun? → Do you play games?
+Kahve sever misin? → Do you like coffee?
+Nerede yaşıyorsun? → Where do you live?
+Ne iş yapıyorsun? → What do you do?
+O yüzüyor mu? → Does she swim?
+
+Trick: Türkçe'de "yor musun, r mısın, iyor mu" varsa → do/does kullan.
+
+BİRİNİN BİR ŞEY YAPIP YAPAMAYACAĞINI SORUYORSUN
+→ can/will/should başa gelir:
+
+Yüzebilir misin? → Can you swim?
+Gelecek misin? → Will you come?
+Gitmeli miyim? → Should I go?
+
+
+Şimdi Türkçe düşün:
+1. "Nerede çalışıyorsun?" → bir eylem soruyorsun (çalışmak). Soru kur.tamam hocayla derse giricem oına sorabileceğim basit soruları sırala 30 tane. o bir kadın zamanında esc gönüllü olarak çalısmalara katılmıs biri youtubada vlog vs de çekiyor.Düzenlenmiş soru listesi oluşturmak için konuları kategorize ettiDüzenlenmiş soru listesi oluşturmak için konuları kategorize ettiHadi sana 30 soru hazırlıyorum, konuya göre grupladım. Basit ve senin bildiğin yapılarla:
+
+Tanışma (1-5)
+
+What is your name?
+Where are you from?
+How old are you?
+Where do you live now?
+Do you like living there?
+
+
+İşi hakkında (6-12)
+
+How long have you been a teacher?
+Do you like teaching?
+Why did you become a teacher?
+How many students do you have?
+What is the hardest thing about teaching?
+Do you teach every day?
+Do you teach other languages?
+
+
+ESC gönüllülük hakkında (13-20)
+
+What is ESC?
+Where did you volunteer?
+Why did you join ESC?
+How long were you a volunteer?
+What did you do there?
+Was it a good experience?
+Were the people friendly?
+Do you recommend ESC to young people?
+
+
+YouTube hakkında (21-26)
+
+Do you have a YouTube channel?
+What kind of videos do you make?
+When did you start YouTube?
+How many subscribers do you have?
+Is it hard to make videos?
+What is your favorite video?
+
+
+Genel / eğlenceli (27-30)
+
+What do you do in your free time?
+Do you like music?
+What is your favorite food?
+Have you ever been to Turkey?
+
+
+Anlamadığında kullan
+
+Can you repeat that?
+Can you speak slowly?
+What does that mean?
+Can you give me an example?
+
+
+Konuşma devam ettirme
+
+Really?
+That's interesting!
+What about you?
+I didn't know that.
+
+
+Kanka dersten önce bu soruları bir oku, hepsini ezberleme ama göz aşinalığın olsun. Özellikle ESC ve YouTube soruları konuşmayı uzatır çünkü kişisel konular, çok anlatır. Dersten sonra gel birlikte değerlendirelim! 🔥genel sorulardan biraz dha yap kanka çokta şey olmnaylaımPivoted toward casual, lighthearted conversation startersPivoted toward casual, lighthearted conversation startersHadi basit ve rahat sorular:
+
+Günlük hayat
+
+What time do you wake up?
+Do you drink coffee or tea?
+What do you eat for breakfast?
+Do you cook?
+Do you have any pets?
+
+
+Hobiler
+
+Do you play any games?
+What kind of movies do you like?
+Do you watch Netflix?
+Do you like reading?
+Do you play any sports?
+
+
+Seyahat
+
+Do you like traveling?
+What is your favorite country?
+Where do you want to go?
+Do you like the beach or mountains?
+What is the best place you visited?
+
+
+Yemek
+
+What is your favorite food?
+Can you cook?
+Do you like spicy food?
+Do you eat fast food?
+What is a popular food in your country?
+
+
+Müzik / film
+
+What kind of music do you listen to?
+Who is your favorite singer?
+What is your favorite movie?
+Do you like horror movies?
+Do you watch anime?
+
+
+Rahat kapanış soruları
+
+Do you like your city?
+Are you a morning person or night person?
+What makes you happy?
+What is your dream?
+Do you have any plans for the weekend?
+
+
+Bunlar çok rahat sorular, konuşma hiç tıkanmaz. O cevap verir, sen de "What about you?" ya da "Really?" ile devam edersin. 🔥kanka bildigin üzere filleri bulmakta zorlanıyorum nedenide cogunu bilmemem galiba en çok kullanılan 100 fil gibi bir liste varmı mesela ?Tasarladı etkileşimli fiil listesi ve filtreleme sistemiTasarladı etkileşimli fiil listesi ve filtreleme sistemiVar kanka! Sana en çok kullanılan 100 fiili hazırlıyorum, Türkçe anlamıyla birlikte. Gruplar halinde vereceğim ki kafanda otursun.
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.25s;
+    animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+Fiil
+Turkce
+Gecmis
+be
+olmak
+was/were
+have
+sahip olmak
+had
+do
+yapmak
+did
+say
+demek
+said
+go
+gitmek
+went
+get
+almak/elde etmek
+got
+make
+yapmak/uretmek
+made
+know
+bilmek
+knew
+think
+dusunmek
+thought
+take
+almak
+took
+see
+gormek
+saw
+come
+gelmek
+came
+want
+istemek
+wanted
+look
+bakmak
+looked
+use
+kullanmak
+used
+find
+bulmak
+found
+give
+vermek
+gave
+tell
+soylemek
+told
+work
+calismak
+worked
+call
+aramak
+called
+try
+denemek
+tried
+ask
+sormak
+asked
+need
+ihtiyac duymak
+needed
+feel
+hissetmek
+felt
+become
+olmak/donusmek
+became
+leave
+ayrilmak
+left
+put
+koymak
+put
+mean
+anlam tasimak
+meant
+keep
+tutmak/devam etmek
+kept
+let
+izin vermek
+let
+begin
+baslamak
+began
+help
+yardim etmek
+helped
+show
+gostermek
+showed
+hear
+duymak
+heard
+play
+oynamak
+played
+run
+kosmak
+ran
+move
+hareket etmek
+moved
+live
+yasamak
+lived
+believe
+inanmak
+believed
+bring
+getirmek
+brought
+happen
+olmak/meydana gelmek
+happened
+write
+yazmak
+wrote
+sit
+oturmak
+sat
+stand
+ayakta durmak
+stood
+lose
+kaybetmek
+lost
+pay
+odemek
+paid
+meet
+tanismak/bulusmak
+met
+buy
+satin almak
+bought
+learn
+ogrenmek
+learned
+eat
+yemek
+ate
+drink
+icmek
+drank
+sleep
+uyumak
+slept
+walk
+yurumek
+walked
+drive
+surmek
+drove
+read
+okumak
+read
+speak
+konusmak
+spoke
+listen
+dinlemek
+listened
+watch
+izlemek
+watched
+open
+acmak
+opened
+close
+kapatmak
+closed
+stop
+durmak
+stopped
+start
+baslamak
+started
+send
+gondermek
+sent
+build
+insa etmek
+built
+understand
+anlamak
+understood
+remember
+hatirlamak
+remembered
+forget
+unutmak
+forgot
+decide
+karar vermek
+decided
+wait
+beklemek
+waited
+change
+degistirmek
+changed
+finish
+bitirmek
+finished
+follow
+takip etmek
+followed
+create
+olusturmak
+created
+like
+sevmek/begenmek
+liked
+love
+asik olmak/sevmek
+loved
+hate
+nefret etmek
+hated
+hope
+ummak
+hoped
+enjoy
+zevk almak
+enjoyed
+sell
+satmak
+sold
+reach
+ulasmak
+reached
+stay
+kalmak
+stayed
+win
+kazanmak
+won
+break
+kirmak
+broke
+fix
+tamir etmek
+fixed
+check
+kontrol etmek
+checked
+save
+kaydetmek/kurtarmak
+saved
+die
+olmek
+died
+kill
+oldurmek
+killed
+grow
+buyumek
+grew
+hold
+tutmak
+held
+turn
+donmek/dondurmek
+turned
+spend
+harcamak
+spent
+talk
+konusmak
+talked
+explain
+aciklamak
+explained
+answer
+cevaplamak
+answered
+pass
+gecmek
+passed
+carry
+tasimak
+carried
+fly
+ucmak
+flew
+fall
+dusmek
+fell
+sing
+sarki soylemek
+sang
+cook
+yemek yapmak
+cooked
+fight
+dovusmek
+fought
+
+  }
+VvisualizeVvisualize show_widgetİşte 100 fiil! Kategorilere göre filtreleyebilirsin, arama da yapabilirsin. Her fiilin Türkçesi ve geçmiş zaman hali de var.
+Dikkat et: geçmiş zaman sütununda -ed ile bitenler düzenli, diğerleri düzensiz (went, bought, took gibi). Düzensiz olanları zamanla ezberleyeceksin.
+Bu listeyi sık sık aç bak. Soru kurarken bir fiil lazım olduğunda buradan kontrol et: bu kelime fiil mi isim mi diye düşünmek yerine listeye bak, oradaysa fiil. 🔥
+Quize dönelim mi?bunlarla ilgili 2 şer örnekte lazım biri ben le olsun diğeride he she it leTasarladı kapsamlı etkileşimli araç oluşturmayıTasarladı kapsamlı etkileşimli araç oluşturmayı100 fiil x 2 örnek = 200 cümle. Sana interaktif bir araç yapıyorum, kategoriye göre filtreleyip bakabileceksin.
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.25s;
+    animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+  }
+VvisualizeVvisualize show_widgetİşte 100 fiil, her birinin 2 örnek cümlesi! Mavi örnekler "I" ile, sarı örnekler "he/she/it" ile.
+102 fiil
+be Temel
+
+olmak
+
+Gecmis: was/were
+
+I am a developer.
+Ben bir geliştiriciyim.
+She is very smart.
+O çok zeki.
+have Temel
+
+sahip olmak
+
+Gecmis: had
+
+I have two cats.
+İki kedim var.
+He has a new car.
+Yeni bir arabası var.
+do Temel
+
+yapmak
+
+Gecmis: did
+
+I do my homework every day.
+Her gün ödevimi yaparım.
+She does her job well.
+İşini iyi yapar.
+say Iletisim
+
+demek
+
+Gecmis: said
+
+I always say thank you.
+Her zaman teşekkür ederim.
+He says hello every morning.
+Her sabah merhaba der.
+go Hareket
+
+gitmek
+
+Gecmis: went
+
+I go to work by bus.
+İşe otobüsle giderim.
+She goes to the gym after work.
+İşten sonra spor salonuna gider.
+get Temel
+
+almak
+
+Gecmis: got
+
+I get up at 7 every morning.
+Her sabah 7'de kalkarım.
+He gets nervous before exams.
+Sınavlardan önce gerginleşir.
+make Temel
+
+yapmak
+
+Gecmis: made
+
+I make coffee every morning.
+Her sabah kahve yaparım.
+She makes beautiful paintings.
+Güzel tablolar yapar.
+know Dusunce
+
+bilmek
+
+Gecmis: knew
+
+I know the answer.
+Cevabı biliyorum.
+He knows three languages.
+Üç dil bilir.
+think Dusunce
+
+düşünmek
+
+Gecmis: thought
+
+I think this is a good idea.
+Bunun iyi bir fikir olduğunu düşünüyorum.
+She thinks too much.
+Çok fazla düşünür.
+take Temel
+
+almak
+
+Gecmis: took
+
+I take the bus to school.
+Okula otobüsle giderim.
+He takes a break every hour.
+Her saat mola verir.
+see Algi
+
+görmek
+
+Gecmis: saw
+
+I see a bird outside.
+Dışarıda bir kuş görüyorum.
+She sees her friends on weekends.
+Arkadaşlarını hafta sonları görür.
+come Hareket
+
+gelmek
+
+Gecmis: came
+
+I come home at 6.
+Eve 6'da gelirim.
+He comes to work early.
+İşe erken gelir.
+want Dusunce
+
+istemek
+
+Gecmis: wanted
+
+I want to learn English.
+İngilizce öğrenmek istiyorum.
+She wants a new phone.
+Yeni bir telefon istiyor.
+look Algi
+
+bakmak
+
+Gecmis: looked
+
+I look at the screen all day.
+Bütün gün ekrana bakarım.
+He looks tired today.
+Bugün yorgun görünüyor.
+use Temel
+
+kullanmak
+
+Gecmis: used
+
+I use VS Code for coding.
+Kod yazmak için VS Code kullanırım.
+She uses her phone a lot.
+Telefonunu çok kullanır.
+find Temel
+
+bulmak
+
+Gecmis: found
+
+I find bugs in my code.
+Kodumda buglar bulurum.
+He finds the work boring.
+İşi sıkıcı bulur.
+give Temel
+
+vermek
+
+Gecmis: gave
+
+I give my best in every project.
+Her projede elimden gelenin en iyisini veririm.
+She gives good advice.
+İyi tavsiyeler verir.
+tell Iletisim
+
+söylemek
+
+Gecmis: told
+
+I tell the truth.
+Doğruyu söylerim.
+He tells funny stories.
+Komik hikayeler anlatır.
+work Is
+
+çalışmak
+
+Gecmis: worked
+
+I work from home.
+Evden çalışırım.
+She works at a tech company.
+Bir teknoloji şirketinde çalışır.
+call Iletisim
+
+aramak
+
+Gecmis: called
+
+I call my mom every day.
+Annemi her gün ararım.
+He calls his clients in the morning.
+Müşterilerini sabah arar.
+try Temel
+
+denemek
+
+Gecmis: tried
+
+I try to improve every day.
+Her gün gelişmeye çalışırım.
+She tries new recipes.
+Yeni tarifler dener.
+ask Iletisim
+
+sormak
+
+Gecmis: asked
+
+I ask questions when I don't understand.
+Anlamadığımda soru sorarım.
+He asks for help.
+Yardım ister.
+need Temel
+
+ihtiyaç duymak
+
+Gecmis: needed
+
+I need more time.
+Daha fazla zamana ihtiyacım var.
+She needs a new laptop.
+Yeni bir laptopa ihtiyacı var.
+feel Dusunce
+
+hissetmek
+
+Gecmis: felt
+
+I feel happy today.
+Bugün mutlu hissediyorum.
+He feels tired after work.
+İşten sonra yorgun hisseder.
+become Temel
+
+olmak
+
+Gecmis: became
+
+I want to become a senior developer.
+Kıdemli geliştirici olmak istiyorum.
+She became a doctor last year.
+Geçen yıl doktor oldu.
+leave Hareket
+
+ayrılmak
+
+Gecmis: left
+
+I leave home at 8.
+Evden 8'de çıkarım.
+He leaves work early on Fridays.
+Cumalar işten erken çıkar.
+put Temel
+
+koymak
+
+Gecmis: put
+
+I put my keys on the table.
+Anahtarlarımı masaya koyarım.
+She puts sugar in her coffee.
+Kahvesine şeker koyar.
+mean Iletisim
+
+anlam taşımak
+
+Gecmis: meant
+
+I mean what I say.
+Söylediğimi kastediyorum.
+It means 'hello' in Turkish.
+Türkçe'de 'merhaba' demek.
+keep Temel
+
+tutmak
+
+Gecmis: kept
+
+I keep my room clean.
+Odamı temiz tutarım.
+She keeps a diary.
+Günlük tutar.
+let Temel
+
+izin vermek
+
+Gecmis: let
+
+I let my friend borrow my book.
+Arkadaşıma kitabımı ödünç verdim.
+He lets his kids play outside.
+Çocuklarının dışarıda oynamasına izin verir.
+begin Temel
+
+başlamak
+
+Gecmis: began
+
+I begin work at 9.
+İşe 9'da başlarım.
+It begins at 8 o'clock.
+Saat 8'de başlar.
+help Temel
+
+yardım etmek
+
+Gecmis: helped
+
+I help my teammates.
+Takım arkadaşlarıma yardım ederim.
+She helps students learn English.
+Öğrencilere İngilizce öğrenmeleri için yardım eder.
+show Iletisim
+
+göstermek
+
+Gecmis: showed
+
+I show my work to the team.
+İşimi takıma gösteririm.
+He shows his skills in every meeting.
+Her toplantıda yeteneklerini gösterir.
+hear Algi
+
+duymak
+
+Gecmis: heard
+
+I hear music from next door.
+Yan odadan müzik duyuyorum.
+She hears birds every morning.
+Her sabah kuşları duyar.
+play Gunluk
+
+oynamak
+
+Gecmis: played
+
+I play games after work.
+İşten sonra oyun oynarım.
+He plays football on Sundays.
+Pazarları futbol oynar.
+run Hareket
+
+koşmak
+
+Gecmis: ran
+
+I run every morning.
+Her sabah koşarım.
+She runs 5 kilometers a day.
+Günde 5 kilometre koşar.
+move Hareket
+
+hareket etmek
+
+Gecmis: moved
+
+I move to a new city next month.
+Gelecek ay yeni bir şehre taşınıyorum.
+He moves very fast.
+Çok hızlı hareket eder.
+live Gunluk
+
+yaşamak
+
+Gecmis: lived
+
+I live in Turkey.
+Türkiye'de yaşıyorum.
+She lives alone.
+Yalnız yaşar.
+believe Dusunce
+
+inanmak
+
+Gecmis: believed
+
+I believe in myself.
+Kendime inanıyorum.
+He believes he can win.
+Kazanabileceğine inanıyor.
+bring Hareket
+
+getirmek
+
+Gecmis: brought
+
+I bring my laptop to work.
+Laptopumu işe getiririm.
+She brings food for everyone.
+Herkes için yemek getirir.
+happen Temel
+
+olmak
+
+Gecmis: happened
+
+I don't know what will happen.
+Ne olacağını bilmiyorum.
+It happens every time.
+Her seferinde olur.
+write Iletisim
+
+yazmak
+
+Gecmis: wrote
+
+I write code every day.
+Her gün kod yazarım.
+She writes blog posts.
+Blog yazıları yazar.
+sit Gunluk
+
+oturmak
+
+Gecmis: sat
+
+I sit at my desk all day.
+Bütün gün masamda otururum.
+He sits in the front row.
+Ön sırada oturur.
+stand Gunluk
+
+ayakta durmak
+
+Gecmis: stood
+
+I stand in line for 20 minutes.
+20 dakika sırada beklerim.
+She stands near the door.
+Kapının yanında durur.
+lose Temel
+
+kaybetmek
+
+Gecmis: lost
+
+I lose my keys all the time.
+Sürekli anahtarlarımı kaybederim.
+He loses his temper easily.
+Kolay sinirlenip kontrolünü kaybeder.
+pay Is
+
+ödemek
+
+Gecmis: paid
+
+I pay my rent on time.
+Kiramı zamanında öderim.
+She pays with her credit card.
+Kredi kartıyla öder.
+meet Gunluk
+
+tanışmak
+
+Gecmis: met
+
+I meet new people at events.
+Etkinliklerde yeni insanlarla tanışırım.
+He meets his clients at the office.
+Müşterileriyle ofiste buluşur.
+buy Gunluk
+
+satın almak
+
+Gecmis: bought
+
+I buy groceries on Saturdays.
+Cumartesi market alışverişi yaparım.
+She buys books online.
+İnternetten kitap alır.
+learn Dusunce
+
+öğrenmek
+
+Gecmis: learned
+
+I learn something new every day.
+Her gün yeni bir şey öğrenirim.
+He learns fast.
+Hızlı öğrenir.
+eat Gunluk
+
+yemek
+
+Gecmis: ate
+
+I eat breakfast at 8.
+Kahvaltıyı 8'de yaparım.
+She eats healthy food.
+Sağlıklı yemek yer.
+drink Gunluk
+
+içmek
+
+Gecmis: drank
+
+I drink water all day.
+Bütün gün su içerim.
+He drinks too much coffee.
+Çok fazla kahve içer.
+sleep Gunluk
+
+uyumak
+
+Gecmis: slept
+
+I sleep at midnight.
+Gece yarısı uyurum.
+She sleeps only 5 hours.
+Sadece 5 saat uyur.
+walk Hareket
+
+yürümek
+
+Gecmis: walked
+
+I walk to work every day.
+Her gün işe yürüyerek giderim.
+He walks his dog in the park.
+Köpeğini parkta gezdirir.
+drive Hareket
+
+sürmek
+
+Gecmis: drove
+
+I drive to the office.
+Ofise arabayla giderim.
+She drives very carefully.
+Çok dikkatli sürer.
+read Dusunce
+
+okumak
+
+Gecmis: read
+
+I read books before sleep.
+Uyumadan önce kitap okurum.
+He reads the news every morning.
+Her sabah haberleri okur.
+speak Iletisim
+
+konuşmak
+
+Gecmis: spoke
+
+I speak Turkish and a little English.
+Türkçe ve biraz İngilizce konuşurum.
+She speaks three languages.
+Üç dil konuşur.
+listen Algi
+
+dinlemek
+
+Gecmis: listened
+
+I listen to music when I code.
+Kod yazarken müzik dinlerim.
+He listens to podcasts.
+Podcast dinler.
+watch Algi
+
+izlemek
+
+Gecmis: watched
+
+I watch YouTube every night.
+Her gece YouTube izlerim.
+She watches horror movies.
+Korku filmi izler.
+open Temel
+
+açmak
+
+Gecmis: opened
+
+I open my laptop at 9.
+Laptopumu 9'da açarım.
+He opens the door for her.
+Ona kapıyı açar.
+close Temel
+
+kapatmak
+
+Gecmis: closed
+
+I close all tabs before sleep.
+Uyumadan önce tüm tabları kapatırım.
+She closes the shop at 9.
+Dükkânı 9'da kapatır.
+stop Temel
+
+durmak
+
+Gecmis: stopped
+
+I stop working at 6.
+6'da çalışmayı bırakırım.
+It stops raining in the afternoon.
+Öğleden sonra yağmur durur.
+start Temel
+
+başlamak
+
+Gecmis: started
+
+I start coding at 9.
+Saat 9'da kod yazmaya başlarım.
+She starts work early.
+İşe erken başlar.
+send Iletisim
+
+göndermek
+
+Gecmis: sent
+
+I send emails every morning.
+Her sabah e-posta gönderirim.
+He sends a message to the team.
+Takıma mesaj gönderir.
+build Is
+
+inşa etmek
+
+Gecmis: built
+
+I build web applications.
+Web uygulamaları geliştiririm.
+She builds her own furniture.
+Kendi mobilyasını yapar.
+understand Dusunce
+
+anlamak
+
+Gecmis: understood
+
+I understand the problem now.
+Şimdi sorunu anlıyorum.
+He understands Turkish a little.
+Biraz Türkçe anlar.
+remember Dusunce
+
+hatırlamak
+
+Gecmis: remembered
+
+I remember my first day at work.
+İşteki ilk günümü hatırlarım.
+She remembers everyone's name.
+Herkesin ismini hatırlar.
+forget Dusunce
+
+unutmak
+
+Gecmis: forgot
+
+I forget passwords all the time.
+Sürekli şifreleri unuturum.
+He forgets to eat when he codes.
+Kod yazarken yemeyi unutur.
+decide Dusunce
+
+karar vermek
+
+Gecmis: decided
+
+I decide quickly.
+Hızlı karar veririm.
+She decided to quit her job.
+İşini bırakmaya karar verdi.
+wait Gunluk
+
+beklemek
+
+Gecmis: waited
+
+I wait for the bus every morning.
+Her sabah otobüs beklerim.
+He waits patiently.
+Sabırla bekler.
+change Temel
+
+değiştirmek
+
+Gecmis: changed
+
+I change my password every month.
+Şifremi her ay değiştiririm.
+She changes her mind a lot.
+Çok sık fikir değiştirir.
+finish Is
+
+bitirmek
+
+Gecmis: finished
+
+I finish work at 6.
+İşi 6'da bitiririm.
+He finishes his tasks on time.
+Görevlerini zamanında bitirir.
+follow Hareket
+
+takip etmek
+
+Gecmis: followed
+
+I follow tech news.
+Teknoloji haberlerini takip ederim.
+She follows the instructions.
+Talimatları takip eder.
+create Is
+
+oluşturmak
+
+Gecmis: created
+
+I create new features.
+Yeni özellikler oluştururum.
+He creates amazing designs.
+Harika tasarımlar oluşturur.
+like Dusunce
+
+sevmek
+
+Gecmis: liked
+
+I like playing games.
+Oyun oynamayı severim.
+She likes chocolate.
+Çikolatayı sever.
+love Dusunce
+
+sevmek
+
+Gecmis: loved
+
+I love coding.
+Kod yazmayı çok severim.
+He loves his family.
+Ailesini sever.
+hate Dusunce
+
+nefret etmek
+
+Gecmis: hated
+
+I hate bugs in my code.
+Kodumdaki buglardan nefret ederim.
+She hates waking up early.
+Erken kalkmaktan nefret eder.
+hope Dusunce
+
+ummak
+
+Gecmis: hoped
+
+I hope I pass the exam.
+Sınavı geçmeyi umuyorum.
+He hopes to get promoted.
+Terfi almayı umuyor.
+enjoy Dusunce
+
+zevk almak
+
+Gecmis: enjoyed
+
+I enjoy learning new things.
+Yeni şeyler öğrenmekten zevk alırım.
+She enjoys cooking.
+Yemek yapmaktan zevk alır.
+sell Is
+
+satmak
+
+Gecmis: sold
+
+I sell my old stuff online.
+Eski eşyalarımı internetten satarım.
+He sells cars for a living.
+Geçimini araba satarak sağlar.
+reach Hareket
+
+ulaşmak
+
+Gecmis: reached
+
+I reach my goals step by step.
+Hedeflerime adım adım ulaşırım.
+She reaches the office at 9.
+Ofise 9'da ulaşır.
+stay Gunluk
+
+kalmak
+
+Gecmis: stayed
+
+I stay home on weekends.
+Hafta sonları evde kalırım.
+He stays up late.
+Geç saatlere kadar oturur.
+win Temel
+
+kazanmak
+
+Gecmis: won
+
+I win sometimes in online games.
+Online oyunlarda bazen kazanırım.
+She wins every argument.
+Her tartışmayı kazanır.
+break Temel
+
+kırmak
+
+Gecmis: broke
+
+I break things when I'm angry.
+Kızgınken bir şeyler kırarım.
+He breaks the rules sometimes.
+Bazen kuralları çiğner.
+fix Is
+
+tamir etmek
+
+Gecmis: fixed
+
+I fix bugs every day.
+Her gün bug düzeltirim.
+She fixes computers.
+Bilgisayar tamir eder.
+check Is
+
+kontrol etmek
+
+Gecmis: checked
+
+I check my email first thing.
+İlk iş e-postamı kontrol ederim.
+He checks the code before pushing.
+Push'lamadan önce kodu kontrol eder.
+save Is
+
+kaydetmek
+
+Gecmis: saved
+
+I save my work every 5 minutes.
+İşimi her 5 dakikada kaydederim.
+She saves money for vacation.
+Tatil için para biriktirir.
+die Temel
+
+ölmek
+
+Gecmis: died
+
+I die a lot in this game.
+Bu oyunda çok ölüyorum.
+The plant dies without water.
+Bitki susuz ölür.
+kill Temel
+
+öldürmek
+
+Gecmis: killed
+
+I kill the final boss.
+Son boss'u öldürüyorum.
+He kills time by watching videos.
+Video izleyerek vakit öldürür.
+grow Temel
+
+büyümek
+
+Gecmis: grew
+
+I grow as a developer every year.
+Her yıl bir geliştirici olarak büyürüm.
+She grows vegetables in her garden.
+Bahçesinde sebze yetiştirir.
+hold Temel
+
+tutmak
+
+Gecmis: held
+
+I hold my phone in my left hand.
+Telefonumu sol elimde tutarım.
+He holds the door for people.
+İnsanlar için kapıyı tutar.
+turn Hareket
+
+dönmek
+
+Gecmis: turned
+
+I turn off my computer at night.
+Geceleri bilgisayarımı kapatırım.
+She turns left at the corner.
+Köşede sola döner.
+spend Gunluk
+
+harcamak
+
+Gecmis: spent
+
+I spend too much time on YouTube.
+YouTube'da çok vakit harcarım.
+He spends money on games.
+Parasını oyunlara harcar.
+talk Iletisim
+
+konuşmak
+
+Gecmis: talked
+
+I talk to my friends online.
+Arkadaşlarımla online konuşurum.
+She talks very fast.
+Çok hızlı konuşur.
+explain Iletisim
+
+açıklamak
+
+Gecmis: explained
+
+I explain the code to my team.
+Kodu takımıma açıklarım.
+He explains things clearly.
+Her şeyi açıkça anlatır.
+answer Iletisim
+
+cevaplamak
+
+Gecmis: answered
+
+I answer emails quickly.
+E-postaları hızlı cevaplarım.
+She answers every question.
+Her soruyu cevaplar.
+pass Hareket
+
+geçmek
+
+Gecmis: passed
+
+I pass the park on my way to work.
+İşe giderken parkın önünden geçerim.
+He passes the exam easily.
+Sınavı kolayca geçer.
+carry Hareket
+
+taşımak
+
+Gecmis: carried
+
+I carry my backpack everywhere.
+Sırt çantamı her yere taşırım.
+She carries her laptop to meetings.
+Toplantılara laptopunu taşır.
+fly Hareket
+
+uçmak
+
+Gecmis: flew
+
+I fly to Istanbul twice a year.
+Yılda iki kez İstanbul'a uçarım.
+He flies for business.
+İş için uçar.
+fall Hareket
+
+düşmek
+
+Gecmis: fell
+
+I fall asleep on the couch.
+Koltukta uyuyakalırım.
+She falls down sometimes.
+Bazen düşer.
+sing Gunluk
+
+şarkı söylemek
+
+Gecmis: sang
+
+I sing in the shower.
+Duşta şarkı söylerim.
+She sings beautifully.
+Güzel şarkı söyler.
+cook Gunluk
+
+yemek yapmak
+
+Gecmis: cooked
+
+I cook dinner every evening.
+Her akşam yemek yaparım.
+He cooks for his family.
+Ailesi için yemek yapar.
+fight Temel
+
+dövüşmek
+
+Gecmis: fought
+
+I fight for what I believe in.
+İnandığım şey için savaşırım.
+He fights with his brother sometimes.
+Bazen kardeşiyle kavga eder.

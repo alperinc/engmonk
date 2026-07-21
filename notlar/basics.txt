@@ -1,0 +1,241 @@
+1. Aylar (Months)
+İngilizce	Türkçe	Telaffuz
+January	Ocak	Cenyueri
+February	Şubat	Februeri
+March	Mart	Març
+April	Nisan	Eyprıl
+May	Mayıs	Mey
+June	Haziran	Cun
+July	Temmuz	Culay
+August	Ağustos	Oogıst
+September	Eylül	Septembır
+October	Ekim	Oktobır
+November	Kasım	Novembır
+December	Aralık	Disembır
+2. Haftanın Günleri (Days)
+İngilizce	Türkçe	Telaffuz
+Monday	Pazartesi	Mandey
+Tuesday	Salı	Tüzdey
+Wednesday	Çarşamba	Venzdey
+Thursday	Perşembe	Törzdey
+Friday	Cuma	Fraydey
+Saturday	Cumartesi	Satırdey
+Sunday	Pazar	Sandey
+3. Sayılar (Numbers)
+İngilizce	Türkçe	Telaffuz
+Zero	Sıfır	Ziro
+One	Bir	Van
+Two	İki	Tu
+Three	Üç	Tri
+Four	Dört	For
+Five	Beş	Fayv
+Six	Altı	Siks
+Seven	Yedi	Sevın
+Eight	Sekiz	Eyt
+Nine	Dokuz	Nayn
+Ten	On	Ten
+Eleven	On bir	İlevın
+Twelve	On iki	Tvelv
+Thirteen	On üç	Törtiin
+Fourteen	On dört	Fortiin
+Fifteen	On beş	Fiftiin
+Sixteen	On altı	Sikstiin
+Seventeen	On yedi	Sevıntiin
+Eighteen	On sekiz	Eytiin
+Nineteen	On dokuz	Nayntiin
+Twenty	Yirmi	Tuenti
+Thirty	Otuz	Törti
+Forty	Kırk	Forti
+Fifty	Elli	Fifti
+Sixty	Altmış	Siksti
+Seventy	Yetmiş	Sevınti
+Eighty	Seksen	Eyti
+Ninety	Doksan	Naynti
+Hundred	Yüz	Handrıd
+Thousand	Bin	Tauzınd
+Million	Milyon	Milyın
+4. Saatler (Time)
+İngilizce	Türkçe	Telaffuz
+What time is it?	Saat kaç?	Vat taym iz it
+It's five o'clock.	Saat beş.	İts fayv oklak
+Half past	Buçuk	Haf past
+Quarter past	Çeyrek geçti	Kortır past
+Quarter to	Çeyrek var	Kortır tu
+5. Mevsimler (Seasons)
+İngilizce	Türkçe	Telaffuz
+Spring	İlkbahar	Spring
+Summer	Yaz	Samır
+Autumn	Sonbahar	Otım
+Fall	Sonbahar	Fol
+Winter	Kış	Vintır
+6. Yönler (Directions)
+İngilizce	Türkçe	Telaffuz
+Left	Sol	Left
+Right	Sağ	Rayt
+Straight	Dümdüz	Streyt
+North	Kuzey	Nort
+South	Güney	Saut
+East	Doğu	İist
+West	Batı	Vest
+7. Aile Bireyleri
+İngilizce	Türkçe	Telaffuz
+Mother	Anne	Madır
+Father	Baba	Fadır
+Sister	Kız kardeş	Sistır
+Brother	Erkek kardeş	Bradır
+Son	Oğul	San
+Daughter	Kız evlat	Dotır
+Wife	Eş (kadın)	Vayf
+Husband	Eş (erkek)	Hazbınd
+Grandmother	Büyükanne	Grendmadır
+Grandfather	Büyükbaba	Grendfadır
+8. Vücut Bölümleri
+İngilizce	Türkçe	Telaffuz
+Head	Baş	Hed
+Eye	Göz	Ay
+Ear	Kulak	İr
+Nose	Burun	Noz
+Mouth	Ağız	Mauth
+Hand	El	Hend
+Arm	Kol	Arm
+Leg	Bacak	Leg
+Foot	Ayak	Fut
+Finger	Parmak	Fingır
+9. Yaygın Fiiller
+İngilizce	Türkçe	Telaffuz
+Be	Olmak	Bi
+Have	Sahip olmak	Hev
+Do	Yapmak	Du
+Go	Gitmek	Gou
+Come	Gelmek	Kam
+Make	Yapmak	Meyk
+Take	Almak	Teyk
+Give	Vermek	Giv
+Get	Almak / Elde etmek	Get
+See	Görmek	Si
+Look	Bakmak	Luk
+Know	Bilmek	Nou
+Think	Düşünmek	Tink
+Want	İstemek	Vant
+Need	İhtiyaç duymak	Niid
+Work	Çalışmak	Vörk
+Eat	Yemek	İit
+Drink	İçmek	Drink
+Sleep	Uyumak	Sliip
+Read	Okumak	Riid
+Write	Yazmak	Rayt
+Speak	Konuşmak	Spiik
+Learn	Öğrenmek	Lörn
+Buy	Satın almak	Bay
+Sell	Satmak	Sel
+10. Zamirler
+İngilizce	Türkçe	Telaffuz
+I	Ben	Ay
+You	Sen / Siz	Yu
+He	O (erkek)	Hi
+She	O (kadın)	Şi
+It	O (nesne/hayvan)	İt
+We	Biz	Vi
+They	Onlar	Dey
+11. Yardımcı Fiiller
+İngilizce	Türkçe	Telaffuz
+am	-im	Em
+is	-dir	İz
+are	-ler / -siniz	Ar
+was	idi	Vaz
+were	idiler	Vör
+do	yapmak (yardımcı)	Du
+does	yapar	Daz
+did	yaptı	Did
+have	sahip olmak	Hev
+has	sahip	Haz
+had	sahipti	Hed
+will	-ecek	Vil
+would	-erdi	Vud
+can	-ebilir	Ken
+could	-ebilirdi	Kud
+should	-meli	Şud
+may	olabilir	Mey
+might	olabilir	Mayt
+must	zorunda	Mast
+12. Edatlar (Prepositions)
+İngilizce	Türkçe	Telaffuz
+in	içinde	İn
+on	üstünde	On
+at	-de / -da	Et
+under	altında	Andır
+over	üzerinde	Ovır
+between	arasında	Bitviin
+behind	arkasında	Bihaynd
+in front of	önünde	İn frant ov
+next to	yanında	Nekst tu
+near	yakınında	Nir
+into	içine	İntu
+out of	dışına	Aut ov
+13. Soru Kelimeleri
+İngilizce	Türkçe	Telaffuz
+What	Ne	Vat
+Who	Kim	Hu
+Where	Nerede	Ver
+When	Ne zaman	Ven
+Why	Neden	Vay
+Which	Hangisi	Viç
+Whose	Kimin	Huz
+How	Nasıl	Hav
+How much	Ne kadar	Hav maç
+How many	Kaç tane	Hav meni
+How often	Ne sıklıkla	Hav ofın
+How long	Ne kadar süre	Hav long
+14. Bağlaçlar
+İngilizce	Türkçe	Telaffuz
+and	ve	End
+but	ama	Bat
+or	veya	Or
+because	çünkü	Bikoz
+so	bu yüzden	Sou
+although	her ne kadar	Olzou
+if	eğer	İf
+while	iken	Vayl
+before	önce	Bifor
+after	sonra	Aftır
+15. Zaman Zarfları
+İngilizce	Türkçe	Telaffuz
+always	her zaman	Olveyz
+usually	genellikle	Yujıvıli
+often	sık sık	Ofın
+sometimes	bazen	Samtaymz
+rarely	nadiren	Rerli
+never	asla	Nevır
+already	çoktan	Olredi
+yet	henüz	Yet
+just	az önce	Cast
+still	hâlâ	Stil
+16. Sıklık İfadeleri
+İngilizce	Türkçe	Telaffuz
+every day	her gün	Evri dey
+once a week	haftada bir	Vans e viik
+twice a month	ayda iki kez	Tvays e manth
+three times a year	yılda üç kez	Tri taymz e yir
+17. Günlük Kalıplar
+İngilizce	Türkçe	Telaffuz
+How are you?	Nasılsın?	Hav ar yu
+Nice to meet you.	Tanıştığıma memnun oldum.	Nays tu miit yu
+Thank you.	Teşekkür ederim.	Tenk yu
+You're welcome.	Rica ederim.	Yor velkım
+Excuse me.	Affedersiniz.	Ekskyuz mi
+I'm sorry.	Üzgünüm.	Aym sori
+I don't know.	Bilmiyorum.	Ay dont nou
+I think so.	Sanırım öyle.	Ay tink sou
+Maybe.	Belki.	Meybi
+Of course.	Tabii ki.	Of kors
+No problem.	Sorun değil.	Nou problım
+18. Ölçü Birimleri
+İngilizce	Türkçe	Telaffuz
+kilogram	kilogram	Kilogrem
+meter	metre	Miitır
+centimeter	santimetre	Sentımiitır
+liter	litre	Liitır
+kilometer	kilometre	Kilomiitır
+mile	mil	Mayl
+inch	inç	İnç
+pound	libre	Paund

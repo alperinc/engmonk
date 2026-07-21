@@ -1,0 +1,1260 @@
+
+KONU 1 — because / when / if
+Üç kelime, üç farklı iş:
+BECAUSE = çünkü → NEDEN sorusuna cevap
+Neden evde kaldın? Çünkü hastaydım.
+
+→ I stayed home because I was sick.
+Neden İngilizce öğreniyorsun? Çünkü iş için lazım.
+
+→ I learn English because I need it for my job.
+WHEN = -dığında, -ince → NE ZAMAN sorusuna cevap
+Ne zaman kahve içersin? Uyandığımda.
+
+→ I drink coffee when I wake up.
+Ne zaman dinlenirsin? Eve geldiğimde.
+
+→ I rest when I get home.
+Önemli: when → olay kesin olacak. Uyanmak kesin, eve gelmek kesin.
+IF = eğer, -sa/-se → BELKİ OLACAK bir koşul
+Eğer zamanım olursa yardım ederim.
+
+→ I will help you if I have time.
+Eğer yağmur yağarsa evde kalacağım.
+
+→ I will stay home if it rains.
+Önemli: if → olay belki olacak belki olmayacak.
+when vs if nasıl ayırırsın?
+
+Kesin olacak → when (uyandığımda, eve geldiğimde)
+Belki olacak → if (zamanım olursa, yağmur yağarsa)
+
+KRİTİK KURAL: if/when'den sonra will KULLANMA
+
+❌ If I will have time
+✅ If I have time
+Sonuç tarafında will var: I will help you
+
+
+KONU 2 — to be (olmak)
+Türkçe'de "-im, -sin, -dir, -dı" ekleri var. İngilizce'de bunların hepsini to be yapıyor.
+Şimdi:
+
+I am → ben ...-ım (I am tired = yorgunum)
+You/We/They are → sen/biz/onlar (We are ready = hazırız)
+He/She/It is → o (She is happy = mutlu)
+
+Geçmiş:
+
+I/He/She/It was → tekil (I was tired = yorgundum)
+You/We/They were → çoğul (They were angry = kızgınlardı)
+
+Gelecek:
+
+Herkes will be → (I will be happy = mutlu olacağım)
+
+NEREDE KULLANIRSIN?
+Sıfatların önünde. İngilizce'de sıfat tek başına duramaz:
+
+❌ I tired
+✅ I am tired
+❌ She happy
+✅ She is happy
+
+TEKİL / ÇOĞUL KURALI:
+Bu seni en çok yakalayan yer. Basit:
+
+Tek şey → is / was (the bug, the server, my friend, nobody)
+Birden fazla → are / were (the bugs, the servers, my friends, Ali and I)
+
+ZAMAN İPUÇLARI:
+
+yesterday, last week, ago → was / were
+now, today, right now → am / is / are
+tomorrow, next week → will be
+
+NOT'UN YERİ:
+
+I am not tired
+She is not happy
+They were not ready
+I will not be happy (not will'den sonra, be'den önce)
+
+
+KONU 3 — to kuralı
+İngilizce'de "to" ne zaman var ne zaman yok? Üç kural:
+KURAL 1: can / will / should / must → TO YOK
+Bu dört özel fiilden sonra to koyma, direkt fiil yaz:
+
+I can swim ✅ (can to swim ❌)
+I will go ✅ (will to go ❌)
+You should study ✅ (should to study ❌)
+You must finish ✅ (must to finish ❌)
+
+KURAL 2: Fiil + isim → TO YOK
+Fiilden sonra bir şey/nesne geliyorsa to koymuyorsun:
+
+I play games ✅ (play to games ❌)
+She finished work ✅ (finished to work ❌)
+He likes coffee ✅ (likes to coffee ❌)
+I need money ✅ (need to money ❌)
+
+İsim mi fiil mi nasıl anlarsın? Dokunabilir/sayabilir misin? Evet → isim.
+KURAL 3: Fiil + fiil → TO VAR
+İki eylem yan yana geliyorsa araya to girer:
+
+I want to learn ✅
+She tried to fix ✅
+He decided to stay ✅
+I forgot to close ✅
+I need to sleep ✅
+
+Türkçe'de "-mek, -meye, -mayı" olan yerler:
+
+öğrenmek istiyorum → want to learn
+düzeltmeye çalıştı → tried to fix
+
+HER CÜMLEDE KENDİNE SOR:
+
+can/will/should/must var mı? → to yok
+Sonraki kelime isim mi? → to yok
+İkisi de değil → to var
+
+
+İşte bu kadar. Üç konu, üç sayfa. Şimdi ne yapmak istersin? Tek tek quiz mi, karışık quiz mi?You said: konu 1 e until koysana yrramkonu 1 e until koysana yrram13 HazClaude responded: Haklısın kanka unuttum 😄 İşte güncellenmiş hali:Acknowledged request and incorporated missing grammar elementAcknowledged request and incorporated missing grammar elementHaklısın kanka unuttum 😄 İşte güncellenmiş hali:
+
+KONU 1 — because / when / if / until
+BECAUSE = çünkü → NEDEN?
+Neden evde kaldın? Çünkü hastaydım.
+
+→ I stayed home because I was sick.
+WHEN = -dığında, -ince → NE ZAMAN?
+Ne zaman kahve içersin? Uyandığımda.
+
+→ I drink coffee when I wake up.
+when → olay kesin olacak.
+IF = eğer, -sa/-se → BELKİ OLACAK koşul
+Eğer zamanım olursa yardım ederim.
+
+→ I will help you if I have time.
+if → olay belki olacak belki olmayacak.
+UNTIL = -e kadar, -ene kadar → BİR ŞEY OLANA KADAR
+Yağmur durana kadar dışarı çıkmayacağım.
+
+→ I won't go outside until it stops raining.
+Sen gelene kadar bekleyeceğim.
+
+→ I will wait until you come.
+Bitirene kadar durma.
+
+→ Don't stop until you finish.
+until → bir şey olana kadar devam eden durum.
+ÖZET:
+
+because → neden? → sebep
+when → ne zaman? → kesin olan zaman
+if → ya olursa? → belirsiz koşul
+until → ne zamana kadar? → bir şey olana kadar
+
+KRİTİK KURAL: if/when/until'den sonra will kullanma. Will sadece sonuç tarafında:
+
+❌ I will wait until you will come
+✅ I will wait until you come
+
+
+Tamam şimdi hazırsan quizlere geçelim. Tek tek mi gidiyoruz yine?You said: nerde kalmıştıknerde kalmıştık22 HazClaude responded: Üç round quiz yapmıştık, sonuçlar şöyleydi:Rekapped tamamlanan üç quiz turunu ve sonraki adımı belirlediRekapped tamamlanan üç quiz turunu ve sonraki adımı belirlediÜç round quiz yapmıştık, sonuçlar şöyleydi:
+
+Round 1 (because/when/if): 4/5
+Round 2 (to be): 3/5
+Round 3 (to kuralı): 3/5
+
+Sonra "konuları tekrar anlat" dedin, anlattım. Until'i de ekledik.
+Şimdi sıra bu quizleri tekrar yapmakta. Konuları taze okudun, bakalım skorlar yükselecek mi.
+Round 1'den başlayalım mı? because / when / if / until 🔥You said: they are warrior in castle doğrumuthey are warrior in castle doğrumu22 HazClaude responded: Yakın ama iki düzeltme:Analyzed grammatical errors in English sentence structureAnalyzed grammatical errors in English sentence structureYakın ama iki düzeltme:
+Birincisi: they = çoğul → warrior da çoğul olmalı:
+
+❌ they are warrior
+✅ they are warriors
+
+Hatırla: tekil/çoğul uyumu. They = onlar → birden fazla savaşçı → warriors
+İkincisi: castle'ın önüne the veya a lazım:
+
+❌ in castle
+✅ in the castle (belirli bir kale)
+✅ in a castle (herhangi bir kale)
+
+Doğrusu:
+They are warriors in the castle.
+Yeni kural öğrendin:
+İngilizce'de isimler tek başına duramaz, önüne a/an veya the gelir:
+
+a → herhangi bir tane (a castle, a warrior)
+the → belirli, bilinen (the castle = şu kale)
+
+Hadi quizlere dönelim mi? 😄You said: i take to life dogrumui take to life dogrumu22 HazClaude responded: Hayır!Analyzed grammatical structure and identified preposition errorAnalyzed grammatical structure and identified preposition errorHayır! Hatırla to kuralını:
+take + life → fiil + isim → to yok!
+
+❌ I take to life
+✅ I take a life
+
+life = hayat/can = dokunabilir mi? Soyut ama isim → to yok.
+Ve yine aynı kural: ismin önüne a lazım:
+I take a life. → Bir can alıyorum.
+Eğer oyunda "can aldım" diyorsan geçmiş zaman:
+I took a life. (take'in geçmişi = took)
+
+Bak az önce öğrendiğin to kuralı tam burada çalışıyor:
+
+can/will/should/must var mı? → hayır
+Sonraki kelime isim mi? → life = isim → to yok
+
+Quizlere dönelim mi kanka? 😄You said: i take to honori take to honor22 HazClaude responded: Yine aynı hata kanka!Analyzed grammatical structure and proposed correctionAnalyzed grammatical structure and proposed correctionYine aynı hata kanka! 😄
+take + honor → fiil + isim → to yok!
+honor = onur/şeref = isim → to koyma.
+
+❌ I take to honor
+✅ I take honor
+
+Kural hep aynı: fiil + isim → araya to girme.
+
+I take a life ✅
+I take honor ✅
+I play games ✅
+I need money ✅
+
+Hepsi fiil + isim, hepsinde to yok.
+To ne zaman olurdu?
+
+I want to take honor → want + take = iki fiil → to var
+I try to take a life → try + take = iki fiil → to var
+
+Kanka bak seni hep aynı şey yakalıyor: isim gördüğünde önüne to koyuyorsun. Kendine her seferinde sor: bu kelime bir eylem mi? Değilse to yok.
+Hadi quizlere dönelim artık, pratikle oturacak bu! 🔥You said: lan bişey sayılabilirse isim demedinmi honor sayılıyomu göt bende fiil die düşündümlan bişey sayılabilirse isim demedinmi honor sayılıyomu göt bende fiil die düşündüm22 HazClaude responded: Haklısın kanka, o trick'i yanlış verdim sana!Acknowledged oversimplified noun-verb distinction rule needed refinementAcknowledged oversimplified noun-verb distinction rule needed refinementHaklısın kanka, o trick'i yanlış verdim sana! "Dokunabilir/sayabilir" sadece somut isimler için çalışıyor. Ama İngilizce'de soyut isimler de var:
+Somut isimler (dokunabilirsin):
+
+→ pizza, computer, car, money
+Soyut isimler (dokunamazsın ama hala isim):
+
+→ honor, love, time, life, happiness, freedom, power, respect
+Bunları saymak veya dokunmak zor ama hala isim.
+Daha iyi trick vereyim sana:
+👉 Bu bir eylem mi? Yapabildiğin bir hareket mi?
+
+run → koşmak → eylem → fiil
+swim → yüzmek → eylem → fiil
+fix → düzeltmek → eylem → fiil
+
+👉 Yoksa bir şey/kavram/durum mu?
+
+honor → şeref → kavram → isim
+love → aşk → kavram → isim
+life → hayat → kavram → isim
+game → oyun → şey → isim
+
+Yani kendine şunu sor:
+"Bu kelimeyi -mek/-mak ile bitirebilir miyim?"
+
+take → almak ✅ → fiil
+run → koşmak ✅ → fiil
+honor → onurlamak? Yok, şeref demek → isim
+life → hayatmak? Yok → isim
+
+Bu daha güvenilir bir trick. Hadi şimdi quizlere dönelim! 😄You said: i take to questioni take to question22 HazClaude responded: Kanka yine aynı!Analyzed phrase structure and verb-noun combinationsAnalyzed phrase structure and verb-noun combinationsKanka yine aynı! 😄
+question = soru → "-mek/-mak ile biter mi?" → sorumak? Hayır → isim → to yok!
+
+❌ I take to question
+✅ I take a question (bir soru alıyorum)
+
+Bak şimdi test ediyorum seni. Şu üç kelime: fiil mi isim mi?
+1. sleep
+
+2. respect
+
+3. fix
+"-mek/-mak ile biter mi?" diye sor kendine.You said: sormak yarramsormak yarram22 HazClaude responded: Hahaha haklısın kanka ama sormak = ask 😄Reconciled linguistic nuance between verb and noun formsReconciled linguistic nuance between verb and noun formsHahaha haklısın kanka ama sormak = ask 😄
+
+sormak = ask (fiil)
+soru = question (isim)
+
+Türkçe'de "soru" ve "sormak" birbirine benziyor ama İngilizce'de tamamen farklı kelimeler:
+
+I ask a question → soru soruyorum (ask = fiil, question = isim)
+I take a question → bir soru alıyorum (question = isim)
+
+Yani "question" = soru = bir şey = isim. Eylemi yapan kelime ask.
+
+Hadi şimdi o üç kelimeye cevap ver:
+1. sleep → fiil mi isim mi?
+
+2. respect → fiil mi isim mi?
+
+3. fix → fiil mi isim mi?You said: yani i take to ask olabilir mi ?yani i take to ask olabilir mi ?22 HazClaude responded: Güzel soru!Değerlendirdi verb kombinasyonunun doğallığını ve uygunluğunuDeğerlendirdi verb kombinasyonunun doğallığını ve uygunluğunuGüzel soru! Kural olarak iki fiil → to var, evet. Ama her fiil her fiille birleşmez. "take to ask" doğru bir kombinasyon değil, anlamsız.
+"take" genelde isimlerle gider:
+
+I take a question → soru alıyorum
+I take a break → mola alıyorum
+I take a photo → fotoğraf çekiyorum
+
+"ask" için doğru kombinasyonlar:
+
+I want to ask → sormak istiyorum ✅
+I need to ask → sormam lazım ✅
+I tried to ask → sormaya çalıştım ✅
+
+Yani to kuralı doğru ama hangi fiiller birleşir o da önemli. To ile çalışan fiiller genelde bunlar:
+want, need, try, decide, forget, start, learn, hope, plan, promise
+"take" bu listede yok. Take hep isimlerle takılır.
+
+Şimdi o üç kelimeye dön kanka:
+1. sleep → fiil mi isim mi?
+
+2. respect → fiil mi isim mi?
+
+3. fix → fiil mi isim mi?You said: i take to ne olur _i take to ne olur _22 HazClaude responded: "take to" aslında özel bir kullanım var ama senin seviyende kafanı karıştırır.Examined phrasal verb usage and opted for simplificationExamined phrasal verb usage and opted for simplification"take to" aslında özel bir kullanım var ama senin seviyende kafanı karıştırır. Şimdilik şunu bil:
+take hep isimlerle çalışır:
+
+I take a break → mola alıyorum
+I take a photo → fotoğraf çekiyorum
+I take a shower → duş alıyorum
+I take a risk → risk alıyorum
+I take a seat → oturuyorum
+I take notes → not alıyorum
+
+"take to + fiil" şeklinde kullanma. Onun yerine:
+
+Bir şey yapmak istiyorsan → I want to take
+Bir şey yapman lazımsa → I need to take
+
+
+Kanka şimdi cidden quizlere dönelim yoksa döngüye giriyoruz 😄
+O üç kelime hala duruyor:
+1. sleep → fiil mi isim mi?
+
+2. respect → fiil mi isim mi?
+
+3. fix → fiil mi isim mi?
+"-mek/-mak ile biter mi?" trick'ini kullan.You said: to olcak aqto olcak aq22 HazClaude responded: Hangisinde to olacak kanka?Analyzed word classifications and verb categorization nuancesAnalyzed word classifications and verb categorization nuancesHangisinde to olacak kanka? Üçünü tek tek söyle:
+1. I want ___ sleep
+
+2. I want ___ respect
+
+3. I want ___ fix the bugYou said: yaw amına kodumu cocugu "i take to" bana bunu fille bitiryaw amına kodumu cocugu "i take to" bana bunu fille bitir22 HazClaude responded: AHAHA tamam tamam anladım ne istediğini 😄Identified gerund construction and formulated grammatical explanationIdentified gerund construction and formulated grammatical explanationAHAHA tamam tamam anladım ne istediğini 😄
+"take to" + fiil olur ama -ing ile gelir:
+
+I took to coding → kodlamaya alıştım/sardım
+She took to swimming → yüzmeye sardı
+He took to running → koşmaya başladı
+
+take to + -ing = bir şeye alışmak, sarmak, başlamak
+Ama bu ileri seviye bir kullanım. Senin seviyende şimdilik bunu bilmen yeterli, ileride karşına çıkacak.
+
+Kanka artık quizlere dönüyoruz yoksa sabaha kadar buradayız 😄
+1. sleep → fiil mi isim mi?
+
+2. respect → fiil mi isim mi?
+
+3. fix → fiil mi isim mi?You said: listening fiilmilistening fiilmi22 HazClaude responded: Evet!Examined verb classification and grammatical functionExamined verb classification and grammatical functionEvet! listen = dinlemek → eylem → fiil
+listening = listen'ın -ing hali, hala fiil.
+
+I am listening to music → müzik dinliyorum
+I like listening to music → müzik dinlemeyi seviyorum
+
+
+Kanka şimdi cidden o üç soruya cevap ver, quize geçeceğiz 😄
+1. sleep → fiil mi isim mi?
+
+2. respect → fiil mi isim mi?
+
+3. fix → fiil mi isim mi?
+Trick: "-mek/-mak ile biter mi?"You said: music isim degilmi nasıl to geldi listening to music e ?music isim degilmi nasıl to geldi listening to music e ?22 HazClaude responded: Çok iyi soru!Disentangled preposition from infinitive marker distinctionDisentangled preposition from infinitive marker distinctionÇok iyi soru! Bu farklı bir "to". İki tane "to" var İngilizce'de:
+TO #1 — iki fiil arasında (öğrendiğimiz)
+
+→ I want to learn
+
+→ She tried to fix
+TO #2 — bazı fiillerin parçası (preposition)
+
+→ listen to music
+
+→ talk to someone
+
+→ go to school
+"listen to" bir set, ayrılmaz. Müzik isim, doğru. Ama buradaki to fiil+fiil kuralından değil. "listen" tek başına kullanılmaz, listen to olarak çalışır.
+Böyle fiiller var:
+
+listen to → dinlemek (I listen to music)
+talk to → konuşmak (I talk to my friend)
+go to → gitmek (I go to school)
+look at → bakmak (I look at the screen)
+wait for → beklemek (I wait for you)
+
+Bunları ezberleyeceksin, kural yok. Her fiil kendi preposition'ıyla gelir.
+Ama senin öğrendiğin to kuralıyla karıştırma:
+
+I want to listen → iki fiil → to ✅
+I listen to music → listen'ın parçası → to ✅
+
+İkisi farklı to ama ikisi de doğru.
+
+Şimdi gerçekten quize dönelim mi? 😄You said: hadi geçek quizehadi geçek quize02:51Claude responded: Hadi!Hazırlandı ilk quiz turuna başlamak içinHazırlandı ilk quiz turuna başlamak içinHadi! Tek tek gidiyoruz. Önce Round 1.
+
+Round 1 — because / when / if / until
+Soru 1/5
+"I will wait ___ you finish your work."
+because, when, if, until?You said: until mi ?until mi ? sonlandırmak icin . ben seni bekleyeceğim sen işini bitir, beacus çünkü olmaz gibi02:54Claude responded: ✅ Tam doğru!Doğruladı "until" kelimesinin doğru kullanımını Türkçe çevirisiyleDoğruladı "until" kelimesinin doğru kullanımını Türkçe çevirisiyle✅ Tam doğru! Ve açıklaman da mükemmel!
+Sen işini bitirene kadar bekleyeceğim → until
+I will wait until you finish your work.
+because olsa → "çünkü işini bitirdin" → mantıksız, beklemekle bitiş sebep-sonuç değil.
+
+Soru 2/5
+"___ the update finishes, don't turn off your computer."
+because, when, if, until?You said: ifif02:55Claude responded: Hmm düşün tekrar!Disambiguated conditional versus temporal conjunction usageDisambiguated conditional versus temporal conjunction usageHmm düşün tekrar! "Güncelleme biterse bilgisayarı kapatma" → eğer biterse kapatma? O mantıksız, bittiyse zaten kapatabilirsin.
+Doğru anlam: güncelleme bitene kadar kapatma → until
+Until the update finishes, don't turn off your computer.
+
+→ Güncelleme bitene kadar bilgisayarını kapatma.
+Until'ı nasıl tanırsın: "bir şey olana kadar yapma/bekle" varsa → until
+
+Don't leave until I come → gelene kadar gitme
+Wait until it stops → durana kadar bekle
+Don't turn off until it finishes → bitene kadar kapatma
+
+
+Soru 3/5
+"I closed the window ___ it ___ too cold."
+İki boşluk. Connector + to be.You said: because it isbecause it is02:58Claude responded: because doğru ✅ Ama zaman uyumuna dikkat!Scrutinized grammatical tense alignment and connector usageScrutinized grammatical tense alignment and connector usagebecause doğru ✅ Ama zaman uyumuna dikkat!
+"closed" = geçmiş zaman → sebebi de geçmiş olmalı:
+
+❌ because it is too cold (şimdi)
+✅ because it was too cold (geçmişte)
+
+I closed the window because it was too cold.
+Hatırla: cümlenin diğer tarafına bak. "closed" gördün → geçmiş → was.
+
+Soru 4/5
+"___ you study hard, you will pass the exam."
+because, when, if, until?You said: if çünkü kesinlik yokif çünkü kesinlik yok02:59Claude responded: ✅ Tam doğru!Doğruladı belirsizlik nedeniyle "if" yanıtınıDoğruladı belirsizlik nedeniyle "if" yanıtını✅ Tam doğru! Çok çalışıp çalışmaman belirsiz → koşul → if.
+If you study hard, you will pass the exam.
+
+Soru 5/5
+"Don't eat anything ___ the doctor comes."
+because, when, if, until?You said: because bişe yemeyin çünkü doktor gelecek ?because bişe yemeyin çünkü doktor gelecek ?03:00Claude responded: Hmm düşün tekrar!Evaluated contextual meaning between two Turkish prepositionsEvaluated contextual meaning between two Turkish prepositionsHmm düşün tekrar! "Doktor gelecek diye yeme" biraz tuhaf. Asıl anlam:
+Doktor gelene kadar bir şey yeme → until
+Don't eat anything until the doctor comes.
+Until'ın kalıbını hatırla: "yapma/bekle + until + bir şey olana kadar"
+
+Don't eat until the doctor comes → gelene kadar yeme
+Don't turn off until it finishes → bitene kadar kapatma
+Don't leave until I come → gelene kadar gitme
+Wait until I call you → arayıp kadar bekle
+
+İpucu: "Don't... until" ve "Wait until" gördüğünde aklına direkt until gelsin.
+
+Round 1 Sonucu: 3/5 ✅
+Geçen sefer de 4/5'ti. because/when/if oturmuş ama until hala yeni, birkaç kere daha pratik lazım.
+
+Round 2 — to be
+Soru 1/5
+"The homework ___ very easy but the exam ___ impossible."
+İki boşluk. İkisi de to be.You said: ikiside is derdim ama ev ödevini kolay buıluyorsa yapmıstır was olucak gibiikiside is derdim ama ev ödevini kolay buıluyorsa yapmıstır was olucak gibi03:03Claude responded: İlk instinctin doğruydu!Değerlendirdi tense tutarlılığını ve zaman göstergelerini analiz ettiDeğerlendirdi tense tutarlılığını ve zaman göstergelerini analiz ettiİlk instinctin doğruydu! İkisi de is ✅
+The homework is very easy but the exam is impossible.
+Cümlede geçmiş zaman ipucu yok (yesterday, last week gibi). Zaman ipucu yoksa şimdiki zaman kullan.
+Fazla düşünme kanka, ipuçlarına bak:
+
+Zaman kelimesi var mı? (yesterday, last week, tomorrow)
+Cümledeki diğer fiiller geçmiş mi?
+
+İkisi de yoksa → şimdiki zaman → is/are.
+
+Soru 2/5
+"My sister and her friends ___ at the party last night."You said: werewere03:04Claude responded: ✅ sister and her friends = birden fazla kişi = çoğul → were, last night = geçmiş → were.Validated grammar rules for plural subjectsValidated grammar rules for plural subjects✅ sister and her friends = birden fazla kişi = çoğul → were, last night = geçmiş → were. Mükemmel!
+
+Soru 3/5
+"This computer ___ very expensive but it ___ worth it."
+İki boşluk, ikisi de to be.You said: is isis is03:04Claude responded: ✅✅ Doğru!Validated grammatical construction for sentence analysisValidated grammatical construction for sentence analysis✅✅ Doğru! Zaman ipucu yok → şimdiki zaman → ikisi de is.
+This computer is very expensive but it is worth it.
+Fazla düşünmedin, ipuçlarına baktın, doğru karar. 🔥
+
+Soru 4/5
+"The customers ___ happy yesterday but today they ___ angry."
+İki boşluk.You said: were, arewere, are03:05Claude responded: ✅✅ Tam doğru!Validated verb conjugation through tense analysisValidated verb conjugation through tense analysis✅✅ Tam doğru! yesterday → were (çoğul + geçmiş), today → are (çoğul + şimdi). Zaman geçişini de yakaladın.
+
+Soru 5/5
+"Nobody ___ perfect but everybody ___ trying."
+İki boşluk.You said: nobody it oluyo sanırım is dicem.nobody it oluyo sanırım is dicem. everybody are03:06Claude responded: Birincisi doğru!Reconciled singular pronoun grammar rules across languagesReconciled singular pronoun grammar rules across languagesBirincisi doğru! Ama ikincide:
+everybody de tekil → is
+Bu tuhaf gelebilir ama İngilizce'de:
+
+nobody → tekil → is
+everybody → tekil → is
+somebody → tekil → is
+anybody → tekil → is
+
+Hepsi -body ile bitiyor, hepsi tekil!
+
+❌ Everybody are trying
+✅ Everybody is trying
+
+Nobody is perfect but everybody is trying.
+Mantık tuhaf biliyorum: "herkes" çoğul gibi hissettiriyor ama İngilizce'de tekil. Ezberle: -body = is
+
+Round 2 Sonucu: 4/5 ✅
+Geçen sefer 3/5'ti, yükseldin! Tekil/çoğul artık oturuyor, sadece everybody gibi tuzaklar kaldı.
+
+Round 3 — to kuralı
+Soru 1/5
+"I want ___ buy a new phone."
+to var mı yok mu?You said: toto03:07Claude responded: ✅ want + buy = iki fiil → to var!Validated grammatical rule for verb pairingValidated grammatical rule for verb pairing✅ want + buy = iki fiil → to var!
+I want to buy a new phone.
+
+Soru 2/5
+"She must ___ finish the report before Friday."
+to var mı yok mu?You said: yokyok03:07Claude responded: ✅ must → to yok!Identified grammatical correction regarding modal verb usageIdentified grammatical correction regarding modal verb usage✅ must → to yok!
+She must finish the report before Friday.
+
+Soru 3/5
+"He decided ___ quit his job."
+to var mı yok mu?You said: toto03:07Claude responded: ✅ decided + quit = iki fiil → to var!Thinking about interpreting an incomplete or unclear requestThinking about interpreting an incomplete or unclear request✅ decided + quit = iki fiil → to var!
+He decided to quit his job.
+
+Soru 4/5
+"They enjoy ___ video games."
+to var mı yok mu?You said: yokyok03:08Claude responded: ✅ video games = isim → to yok!Verified grammatical rule applicationVerified grammatical rule application✅ video games = isim → to yok!
+They enjoy video games.
+
+Soru 5/5
+"I promised ___ help but I forgot ___ call him."
+İki boşluk. Tam cümle yaz.You said: to, unutmak ve aramak ta fiil gibi orası da toto, unutmak ve aramak ta fiil gibi orası da to03:09Claude responded: ✅✅ İkisi de doğru!Doğruladı infinitif yapısının her iki durumda gerekli olduğunuDoğruladı infinitif yapısının her iki durumda gerekli olduğunu✅✅ İkisi de doğru! Açıklaman da mükemmel!
+
+promised + help = iki fiil → to var ✅
+forgot + call = iki fiil → to var ✅
+
+I promised to help but I forgot to call him.
+
+Round 3 Sonucu: 5/5 🔥🔥🔥
+FULL SKOR KANKA!
+
+Genel Tablo
+RoundGeçen seferŞimdiRound 1 (connectors)4/53/5 ⚠️ until yeniRound 2 (to be)3/54/5 ✅Round 3 (to kuralı)3/55/5 🔥
+To kuralı tamamen oturmuş. To be de yükseldi. Connector'larda until yeni olduğu için biraz düştün ama because/when/if sağlam.
+Şimdi ne yapalım?
+A) Until için birkaç soru daha pratik
+
+B) Karışık final quiz (her şey bir arada)
+
+C) Yeni konuya geçelim (question forms)You said: connectorlar için bi quiz dahaconnectorlar için bi quiz daha03:18Claude responded: Hadi!Tasarladı beş soru bağlaç konusundaTasarladı beş soru bağlaç konusundaHadi! Bu sefer until'a ağırlık vereceğim 🔥
+
+Soru 1/5
+"Keep coding ___ you find the bug."
+because, when, if, until?You said: untiluntil03:18Claude responded: ✅ Bug'ı bulana kadar kodlamaya devam et → until!Examined conditional loop syntax and semanticsExamined conditional loop syntax and semantics✅ Bug'ı bulana kadar kodlamaya devam et → until!
+Keep coding until you find the bug.
+"Keep ... until" kalıbını da yakaladın. Don't ... until gibi.
+
+Soru 2/5
+"I didn't understand the code ___ my friend explained it."
+because, when, if, until?You said: untiluntil03:19Claude responded: ✅ Tam doğru!Validated grammatical correctness of conjunction usageValidated grammatical correctness of conjunction usage✅ Tam doğru! Arkadaşım açıklayıp kadar anlamadım → until!
+I didn't understand the code until my friend explained it.
+"Didn't ... until" kalıbını da kapmışsın:
+
+I didn't understand until he explained
+Don't leave until I come
+Keep coding until you find it
+
+
+Soru 3/5
+"___ you press the button, the system will restart."
+because, when, if, until?You said: whenwhen03:20Claude responded: ✅ Doğru!Weighed semantic distinction between conditional and temporal languageWeighed semantic distinction between conditional and temporal language✅ Doğru! Butona basınca sistem yeniden başlayacak. Basma eylemi beklenen bir şey → when.
+When you press the button, the system will restart.
+if de olabilirdi ama when daha doğal çünkü bu bir talimat, butona basılması bekleniyor.
+
+Soru 4/5
+"Don't deploy the code ___ all tests pass."
+because, when, if, until?You said: untiluntil03:21Claude responded: ✅ Testlerin hepsi geçene kadar deploy etme → until!Gauged comprehension and prepared closureGauged comprehension and prepared closure✅ Testlerin hepsi geçene kadar deploy etme → until!
+Don't deploy the code until all tests pass.
+"Don't ... until" kalıbı artık sende oturdu. 🔥
+
+Soru 5/5
+"I will keep practicing ___ I become fluent."
+because, when, if, until?You said: untiluntil03:22Claude responded: ✅ Akıcı olana kadar pratik yapmaya devam edeceğim → until!Validated correct translation choiceValidated correct translation choice✅ Akıcı olana kadar pratik yapmaya devam edeceğim → until!
+I will keep practicing until I become fluent.
+"Keep ... until" kalıbı da oturmuş.
+
+Round Sonucu: 5/5 🔥🔥🔥
+FULL SKOR! Until artık sende oturdu.
+Until kalıpları kafanda:
+
+Don't ... until → yapma ... -ene kadar
+Keep ... until → devam et ... -ene kadar
+Wait until → bekle ... -ene kadar
+Didn't ... until → -ene kadar yapmadım
+
+
+Genel durum:
+KonuSon skorbecause/when/if/until5/5 🔥to be4/5 ✅to kuralı5/5 🔥
+Kanka bayağı ilerleme var. Şimdi ne yapmak istersin?
+A) Karışık final quiz (her şey bir arada)
+
+B) Yeni konuya geçelim (question forms)You said: bi connector daha yap ama untile agırlık verme bu sefeerbi connector daha yap ama untile agırlık verme bu sefeer03:22Claude responded: Hadi!Orchestrated balanced connector quiz, sidestepping until emphasisOrchestrated balanced connector quiz, sidestepping until emphasisHadi! Bu sefer hepsini eşit dağıtıyorum 🔥
+
+Soru 1/5
+"She smiled ___ she saw the surprise."
+because, when, if, until?You said: untiluntil03:23Claude responded: Hmm düşün tekrar!Evaluated word choice semantics and alternativesEvaluated word choice semantics and alternativesHmm düşün tekrar! "Sürprizi görene kadar gülümsedi" → görmeden önce gülümsüyordu, görünce durdu? Bu tuhaf.
+Doğru anlam: sürprizi gördüğünde gülümsedi → when
+She smiled when she saw the surprise.
+
+→ Sürprizi gördüğünde gülümsedi.
+Fark:
+
+when → o an oldu, gördü ve gülümsedi
+until → bir şey olana kadar devam eden durum
+
+Until olsaydı ters anlam çıkardı:
+
+"She smiled until she saw the surprise" → sürprizi görene kadar gülümsüyordu, görünce gülümsemeyi bıraktı 😅
+
+Soru 2/5
+"I can't buy the game ___ it ___ too expensive."
+İki boşluk. Connector + to be.You said: because it isbecause it is03:23Claude responded: ✅✅ Tam doğru!Validated grammatical correctness of phrase componentsValidated grammatical correctness of phrase components✅✅ Tam doğru! Neden alamıyorum → çünkü çok pahalı → because, zaman ipucu yok → şimdi → is.
+I can't buy the game because it is too expensive.
+
+Soru 3/5
+"___ you finish the project on time, you will get a bonus."
+because, when, if, until?You said: when cünkü kesinlik belirtiyor zamanında bitirirsen bonus kazanacaksın diyowhen cünkü kesinlik belirtiyor zamanında bitirirsen bonus kazanacaksın diyo03:24Claude responded: Hmm düşün tekrar!Ayırt etti koşullu ifade ile kesinlik arasındaki farkıAyırt etti koşullu ifade ile kesinlik arasındaki farkıHmm düşün tekrar! Projeyi zamanında bitirecek misin? Kesin mi?
+Belki bitirirsin belki bitiremezsin → belirsiz → if
+If you finish the project on time, you will get a bonus.
+Bak cümlede "zamanında bitirirsen" diyor → -irse = koşul = if
+when olsaydı:
+
+"When you finish the project" → projeyi kesin bitireceksin, ne zaman bitireceğini bekliyoruz
+if olunca:
+
+"If you finish on time" → zamanında bitirip bitirmemen belli değil, ama bitirirsen bonus var
+İpucu: "on time" (zamanında) varsa genelde if ile gelir çünkü zamanında yapmak her zaman belirsiz.
+
+Soru 4/5
+"He was a good student ___ he always studied hard."
+because, when, if, until?You said: becausebecause03:25Claude responded: ✅ Neden iyi bir öğrenciydi → çünkü hep çok çalışıyordu → because!Identified grammatical function and illustrated with exampleIdentified grammatical function and illustrated with example✅ Neden iyi bir öğrenciydi → çünkü hep çok çalışıyordu → because!
+He was a good student because he always studied hard.
+
+Soru 5/5
+"___ I save enough money, I will buy a new car."
+because, when, if, until?You said: whenwhen03:25Claude responded: ✅ Kabul!Examined temporal versus conditional language nuanceExamined temporal versus conditional language nuance✅ Kabul! Yeterli parayı biriktirmek sadece zaman meselesi, eninde sonunda biriktireceğim → when
+When I save enough money, I will buy a new car.
+if de olabilirdi ama senin düşüncen mantıklı: para biriktirmek kesin, sadece ne zaman olacağı belli değil → when.
+Bak if olsa anlam değişir:
+
+When I save enough → biriktireceğim, sadece zaman lazım
+If I save enough → belki biriktirebilirim belki biriktiremem
+
+
+Round Sonucu: 3/5 ✅
+SoruSenin cevabınDoğruDurum1untilwhen❌2because, isbecause, is✅3whenif❌4becausebecause✅5whenwhen✅
+Seni yakalayan yer hep aynı: when vs if ayrımı.
+Kafana şunu kazı:
+
+-ince, -dığında → kesin olacak → when
+-irse, -se → belki olacak → if
+
+Türkçe çevirini yap, hangi ek geliyorsa o connector'ı seç. Bir round daha mı yoksa geçelim mi?You said: connector devamconnector devam03:26Claude responded: Hadi!Identified connector quiz focus on when versus if distinctionIdentified connector quiz focus on when versus if distinctionHadi! Bu sefer when vs if ayrımına bastıracağım 🔥
+
+Soru 1/5
+"___ the movie ends, let's go eat something."
+because, when, if, until?You said: whenwhen03:27Claude responded: ✅ Film kesin bitecek, sadece zamanını bekliyorsun → when!Validated temporal conjunction usage through practical exampleValidated temporal conjunction usage through practical example✅ Film kesin bitecek, sadece zamanını bekliyorsun → when!
+When the movie ends, let's go eat something.
+
+Soru 2/5
+"___ you get a promotion, will you buy a new car?"
+because, when, if, until?You said: if gibi promosyon alırsan.if gibi promosyon alırsan. ama çalısanlar her sene promosyon alabilir when de olabilir kesinlik03:29Claude responded: İyi düşünüyorsun ama terfi almak garanti değil.Tartışıldı koşullu durumlar ile kesinlik arasındaki farkTartışıldı koşullu durumlar ile kesinlik arasındaki farkİyi düşünüyorsun ama terfi almak garanti değil. Her çalışan her sene terfi almaz, performansa bağlı → belirsiz → if
+If you get a promotion, will you buy a new car?
+Türkçe'ye çevir: "Eğer terfi alırsan" → -ırsan = belirsiz = if
+when olsaydı: "Terfi aldığında" → sanki kesin alacakmış gibi. Tuhaf olur.
+İpucu: kendin emin değilsen → if seç. Çünkü emin olmaman zaten belirsizlik demek 😄
+
+Soru 3/5
+"___ I turn 30, I want to have my own company."
+because, when, if, until?You said: if, 30 a dönebilsem çünküif, 30 a dönebilsem çünkü03:30Claude responded: Haha kanka "turn 30" burada "30 yaşına girmek" demek, "geri dönmek" değil 😄Untangled Turkish grammar nuance regarding temporal phrasingUntangled Turkish grammar nuance regarding temporal phrasingHaha kanka "turn 30" burada "30 yaşına girmek" demek, "geri dönmek" değil 😄
+
+turn 30 = 30 yaşına girmek
+turn back = geri dönmek
+
+30 yaşına girmek kesin (hayatta olduğun sürece kesin olacak) → sadece zamanını bekliyorsun → when
+When I turn 30, I want to have my own company.
+
+→ 30 yaşına girdiğimde kendi şirketim olsun istiyorum.
+if olsaydı: "Eğer 30 yaşına girersem" → sanki belki girmeyecekmiş gibi, tuhaf 😅
+Hatırla:
+
+Yaş almak → kesin → when I turn 30
+Doğum günü → kesin → when my birthday comes
+Mezun olmak → kesin (umarız) → when I graduate
+
+
+Soru 4/5
+"___ it snows tomorrow, school will be cancelled."
+because, when, if, until?You said: ifif03:31Claude responded: ✅ Yarın kar yağması kesin değil, belki yağar belki yağmaz → if!Validated conditional logic regarding weather uncertaintyValidated conditional logic regarding weather uncertainty✅ Yarın kar yağması kesin değil, belki yağar belki yağmaz → if!
+If it snows tomorrow, school will be cancelled.
+Hava durumu her zaman belirsiz → if. 🔥
+
+Soru 5/5
+"___ the sun rises, the birds start singing."
+because, when, if, until?You said: whenwhen03:32Claude responded: ✅ Güneş her gün kesin doğuyor → rutin → when!Validated temporal certainty through natural occurrenceValidated temporal certainty through natural occurrence✅ Güneş her gün kesin doğuyor → rutin → when!
+When the sun rises, the birds start singing.
+
+Round Sonucu: 4/5 ✅
+SoruCevabınDoğruDurum1 - movie endswhenwhen✅2 - promotionifif✅3 - turn 30ifwhen❌4 - snowsifif✅5 - sun riseswhenwhen✅
+Kanka baya gelişme var! when vs if artık oturmaya başladı. Seni yakalayan tek yer "turn 30" oldu çünkü kelimeyi yanlış anladın, mantık olarak doğru düşünüyordun.
+Şimdi sana basit trick:
+Doğa/biyoloji/zaman → kesin → when
+
+Güneş doğar → when
+Yaşlanırsın → when
+Gece olur → when
+
+İnsan kararı/dış etken → belirsiz → if
+
+Terfi almak → if
+Hava durumu → if
+Sınav geçmek → if
+
+Bir round daha mı yoksa başka konuya geçelim mi?You said: bi roun dahabi roun daha03:33Claude responded: Hadi!Orchestrated another round of connector assessmentsOrchestrated another round of connector assessmentsHadi! 🔥
+
+Soru 1/5
+"I didn't leave my desk ___ I fixed the bug."
+because, when, if, until?You said: untiluntil03:34Claude responded: ✅ Bug'ı düzeltene kadar masamdan kalkmadım → until!Validated grammatical pattern across languagesValidated grammatical pattern across languages✅ Bug'ı düzeltene kadar masamdan kalkmadım → until!
+I didn't leave my desk until I fixed the bug.
+"Didn't ... until" kalıbı artık oturmuş sende. 🔥
+
+Soru 2/5
+"___ you eat too much sugar, you will gain weight."
+because, when, if, until?You said: ifif03:35Claude responded: ✅ Çok şeker yiyip yememek sana bağlı → belirsiz → if!Validated linguistic precision regarding conditional statementsValidated linguistic precision regarding conditional statements✅ Çok şeker yiyip yememek sana bağlı → belirsiz → if!
+If you eat too much sugar, you will gain weight.
+
+Soru 3/5
+"___ winter comes, the days get shorter."
+because, when, if, until?You said: whenwhen03:35Claude responded: ✅ Kış gelmesi doğa olayı → kesin → when!Validated seasonal reasoning about natural occurrencesValidated seasonal reasoning about natural occurrences✅ Kış gelmesi doğa olayı → kesin → when! Az önceki trick'i kullandın:
+When winter comes, the days get shorter.
+Doğa/biyoloji/zaman → kesin → when. Oturmuş! 🔥
+
+Soru 4/5
+"He became a better developer ___ he started reading documentation."
+because, when, if, until?You said: becausebecause03:37Claude responded: ✅ Neden daha iyi bir developer oldu → çünkü dökümantasyon okumaya başladı → sebep → because!Validated grammatical correctness and explored alternative phrasing optionsValidated grammatical correctness and explored alternative phrasing options✅ Neden daha iyi bir developer oldu → çünkü dökümantasyon okumaya başladı → sebep → because!
+He became a better developer because he started reading documentation.
+
+Soru 5/5
+"___ the alarm goes off, I hit snooze every time."
+because, when, if, until?You said: alarm kapanmazsa ifalarm kapanmazsa if03:38Claude responded: Hmm burada kelime tuzağı var!Clarified alarm terminology and routine behavior explanationClarified alarm terminology and routine behavior explanationHmm burada kelime tuzağı var!
+"goes off" = kapanmak değil, tam tersi → çalmak, ötmek!
+
+alarm goes off = alarm çalıyor 🔔
+alarm turns off = alarm kapanıyor
+
+Ve "every time" var → her seferinde → bu bir rutin → when
+When the alarm goes off, I hit snooze every time.
+
+→ Alarm her çaldığında erteleme tuşuna basarım.
+when çünkü:
+
+Alarm her sabah kesin çalıyor → kesin olay
+"every time" → rutin/alışkanlık
+
+
+Round Sonucu: 4/5 ✅
+SoruCevabınDoğruDurum1 - fixed buguntiluntil✅2 - sugarifif✅3 - winterwhenwhen✅4 - documentationbecausebecause✅5 - alarmifwhen❌
+Kanka mantığın doğruydu ama "goes off" kelimesini yanlış anladın. Bu bir phrasal verb → ileride bu konuya gireceğiz. Roadmap'te 6. sırada var.
+Yeni öğrendiğin:
+
+goes off = çalar/patlar (alarm goes off, bomb goes off)
+turns off = kapanır
+
+Connector'lar artık sağlam. Şimdi ne yapalım?
+A) Karışık final quiz (her şey bir arada)
+
+B) Yeni konuya geçelim (question forms)You said: aa03:39Claude responded: Karışık final quiz!Devised comprehensive quiz amalgamating grammar rulesDevised comprehensive quiz amalgamating grammar rulesKarışık final quiz! Her şey bir arada: connectors + to be + to kuralı. 10 soru. 🔥
+
+Soru 1/10
+"I ___ very nervous ___ I had my first job interview."
+İki boşluk. To be + connector.You said: am becasuseam becasuse03:39Claude responded: because olabilir ✅ Ama to be'de dikkat!Evaluated verb tense and connector optionsEvaluated verb tense and connector optionsbecause olabilir ✅ Ama to be'de dikkat!
+"had" = geçmiş zaman → sen de geçmiş olmalısın:
+
+❌ I am nervous (şimdi)
+✅ I was nervous (geçmişte)
+
+Hatırla: cümlenin diğer tarafına bak. "had" gördün → geçmiş → was.
+I was very nervous because I had my first job interview.
+Küçük typo da: becasuse → because 😄
+
+Soru 2/10
+"They ___ able to finish the project ___ they worked overtime."
+İki boşluk. To be + connector.You said: are ifare if03:41Claude responded: İkisinde de hata var, bakalım:Analyzed verb tense and connector logic for sentence completionAnalyzed verb tense and connector logic for sentence completionİkisinde de hata var, bakalım:
+Birincisi: "worked" = geçmiş → they + geçmiş = were
+
+❌ They are able (şimdi)
+✅ They were able (geçmişte)
+
+İkincisi: Fazla mesai yaptılar → o yüzden bitirebildiler → sebep → because
+"worked" geçmiş zaman, yani bu olay zaten oldu. if olsaydı "belki yaparlardı" anlamı çıkardı ama burada yapmışlar, bitmiş.
+They were able to finish the project because they worked overtime.
+İpucu: cümledeki fiiller geçmiş zamandaysa olay zaten olmuş → if değil because.
+
+Soru 3/10
+"___ you want ___ become a good developer, you should ___ practice every day."
+Üç boşluk. Connector + to + to meselesi.You said: if you want to becomeif you want to become03:43Claude responded: İlk ikisi doğru!Verified answers and identified incomplete exerciseVerified answers and identified incomplete exerciseİlk ikisi doğru! ✅✅
+
+if → koşul, belki istiyorsun belki istemiyorsun ✅
+want to become → iki fiil → to var ✅
+
+Üçüncü boşluk kaldı: "you should ___ practice"
+to var mı yok mu?You said: yokyok03:43Claude responded: ✅ should → to yok!Validated grammar rule about modal verbsValidated grammar rule about modal verbs✅ should → to yok!
+If you want to become a good developer, you should practice every day.
+Üçünü de doğru yaptın! 🔥
+
+Soru 4/10
+"The employees ___ happy ___ the company decided ___ increase their salaries."
+Üç boşluk. To be + connector + to meselesi.You said: işçiler mutlu onlar are olacak gibi.işçiler mutlu onlar are olacak gibi. because , decided to increase03:45Claude responded: ✅✅✅ Hepsi doğru!Değerlendirdi tense uyumunu ve bağlaç seçiminiDeğerlendirdi tense uyumunu ve bağlaç seçimini✅✅✅ Hepsi doğru!
+
+employees = çoğul → are ✅ (were de olurdu ama are kabul)
+neden mutlular → şirket maaş artırdı → because ✅
+decided + increase = iki fiil → to var ✅
+
+The employees are happy because the company decided to increase their salaries.
+
+Soru 5/10
+"I ___ not give up ___ I reach my goal."
+İki boşluk. Tam cümle yaz.You said: i am not give up untili am not give up until03:47Claude responded: until doğru ✅ Ama ilk kısımda hata:Identified grammatical error and formulated correctionIdentified grammatical error and formulated correctionuntil doğru ✅ Ama ilk kısımda hata:
+"Hedefime ulaşana kadar vazgeçmeyeceğim" → gelecekten bahsediyorsun → will
+
+❌ I am not give up
+✅ I will not give up
+
+"give up" bir fiil, sıfat değil. Sıfat olsaydı am/is/are kullanırdın ama burada bir eylem → will.
+
+I am not tired → tired sıfat → am ✅
+I will not give up → give up fiil → will ✅
+
+I will not give up until I reach my goal.
+
+Soru 6/10
+"She couldn't sleep ___ the music ___ too loud."
+İki boşluk. Connector + to be.You said: because , isbecause , is03:48Claude responded: because doğru ✅ Ama zaman uyumu!Scrutinized grammatical tense alignmentScrutinized grammatical tense alignmentbecause doğru ✅ Ama zaman uyumu!
+"couldn't" = geçmiş → müzik de geçmişte gürültülüydü → was
+
+❌ the music is too loud (şimdi)
+✅ the music was too loud (geçmişte)
+
+She couldn't sleep because the music was too loud.
+Kanka bu hata seni tekrar tekrar yakalıyor. Basit kural:
+Cümlede didn't, couldn't, wasn't, weren't gördüğünde → diğer taraf da geçmiş → was/were
+
+Soru 7/10
+"___ I graduate, I will try ___ find a good job."
+İki boşluk. Connector + to meselesi.You said: olum uyuyamadı o an degilmi işte uyuyamadım gibiolum uyuyamadı o an degilmi işte uyuyamadım gibi03:49Claude responded: Anlıyorum ne demek istediğin!Reconciled past tense grammar across Turkish and English contextsReconciled past tense grammar across Turkish and English contextsAnlıyorum ne demek istediğin! O an müzik gürültülüydü, o an uyuyamadı. Ama ikisi de geçmişte olan bir an.
+Türkçe'de düşün:
+"Uyuyamadı çünkü müzik çok gürültülüydü"
+"gürültülüydü" → geçmiş → was
+Şimdi gürültülü olsa is derdin:
+
+→ I can't sleep because the music is too loud. (şu an)
+Ama "couldn't" dediğin an her şey geçmişe gitti:
+
+→ She couldn't sleep because the music was too loud. (o an)
+Basit trick: couldn't = was, can't = is
+
+Şimdi soru 7'ye dön:
+"___ I graduate, I will try ___ find a good job."
+İki boşluk. Connector + to meselesi.You said: if , try to findif , try to find03:50Claude responded: to doğru ✅ try + find = iki fiil → to var!Evaluated conditional phrasing and verb construction validityEvaluated conditional phrasing and verb construction validityto doğru ✅ try + find = iki fiil → to var!
+if de kabul ama when daha doğal. Hatırla: mezun olmak genelde kesin bir olay, sadece zamanını bekliyorsun.
+
+When I graduate → mezun olacağım, sadece zaman meselesi
+If I graduate → belki olurum belki olamam (biraz karamsar 😅)
+
+When I graduate, I will try to find a good job.
+Ama if desen yanlış değil, kabul ✅
+
+Soru 8/10
+"The team ___ exhausted ___ they ___ working for 12 hours."
+Üç boşluk. To be + connector + to be. Tam cümle yaz.You said: takım they oluyor are exhausted because they weretakım they oluyor are exhausted because they were03:53Claude responded: because doğru ✅ they were doğru ✅ Ama birincide dikkat:Evaluated grammar rules and verb tense consistencyEvaluated grammar rules and verb tense consistencybecause doğru ✅ they were doğru ✅ Ama birincide dikkat:
+The team = tek bir takım = tekil → is (ya da was)
+
+❌ The team are exhausted
+✅ The team is exhausted
+
+Hatırla: team, company, family → tek grup → tekil → is/was
+
+The team is
+The players are (oyuncular çoğul)
+
+The team is exhausted because they were working for 12 hours.
+
+Soru 9/10
+"Don't touch anything ___ I come back."
+because, when, if, until?You said: whenwhen03:54Claude responded: Hmm düşün tekrar!Disambiguated temporal conjunction versus conditional clause meaningDisambiguated temporal conjunction versus conditional clause meaningHmm düşün tekrar! "Don't ... ___" kalıbını hatırla:
+
+Don't eat until the doctor comes
+Don't deploy until all tests pass
+Don't leave until I come
+
+"Don't" + bir eylem + until = "-ene kadar yapma"
+Don't touch anything until I come back.
+
+→ Ben dönene kadar hiçbir şeye dokunma.
+when olsaydı:
+
+"Don't touch anything when I come back" → döndüğümde dokunma → tuhaf, sanki dönmeden önce dokunabilirmiş gibi 😅
+İpucu: "Don't ... until" gördüğünde otomatik until seç!
+
+Soru 10/10 — Son soru! 🔥
+"If the weather ___ nice this weekend, I want ___ go ___ the beach."
+Üç boşluk. To be + to meselesi + preposition. Tam cümle yaz.You said: is nice the weekend, i want to go at the beachis nice the weekend, i want to go at the beach03:56Claude responded: İlk ikisi doğru!Scrutinized grammar errors and identified preposition mistakesScrutinized grammar errors and identified preposition mistakesİlk ikisi doğru! Ama sonuncusu:
+go her zaman to ile gelir → "go to" bir set:
+
+❌ go at the beach
+✅ go to the beach
+
+Fark:
+
+go to the beach → plaja gitmek (hareket)
+be at the beach → plajda olmak (konum)
+
+"I want to go" = gitmek istiyorum → hareket → to
+Hatırla: listen to, talk to, go to → bazı fiillerin kendi preposition'ı var.
+Doğrusu:
+If the weather is nice this weekend, I want to go to the beach.
+
+Final Quiz Sonucu
+6/10 doğru 🎯
+SoruDurumHata1 - nervous❌am → was (zaman uyumu)2 - overtime❌are → were, if → because3 - developer✅4 - salaries✅5 - give up❌am → will (fiil için will)6 - music❌is → was (zaman uyumu)7 - graduate✅8 - exhausted✅team = tekil yakaladı9 - come back❌when → until10 - beach✅go to öğrendin
+Seni en çok yakalayan şey hala aynı: zaman uyumu. Cümlede geçmiş zaman gördüğünde diğer taraf da geçmiş olmalı. Şunu kafana kazı:
+👉 Cümlede didn't, couldn't, was, were, worked, had gördüğünde → diğer taraf da was/were
+Bir quiz daha mı yoksa yeni konuya mı?You said: bi quiz daha sonra yeni konubi quiz daha sonra yeni konu03:58Claude responded: Hadi son karışık quiz!Orchestrated quiz sequence before pivoting topicsOrchestrated quiz sequence before pivoting topicsHadi son karışık quiz! 🔥
+
+Soru 1/10
+"She ___ sad yesterday ___ her cat ___ sick."
+Üç boşluk. To be + connector + to be.You said: was sad yesterday because her cat waswas sad yesterday because her cat was03:59Claude responded: ✅✅✅ Mükemmel!Verified grammatical accuracy across sentence componentsVerified grammatical accuracy across sentence components✅✅✅ Mükemmel! Zaman uyumu da tam doğru! yesterday → was, because → sebep, cat tekil → was. 🔥
+
+Soru 2/10
+"I will keep studying ___ I ___ fluent in English."
+İki boşluk. Connector + to be.You said: i will keep studying because i will bei will keep studying because i will be04:01Claude responded: İkisinde de hata var:Evaluated grammatical logic and connector usage rulesEvaluated grammatical logic and connector usage rulesİkisinde de hata var:
+Birincisi: "Akıcı olana kadar çalışmaya devam edeceğim" → until
+because olsa: "çalışacağım çünkü akıcı olacağım" → mantıksız, akıcı olmak sonuç, sebep değil.
+Hatırla: "keep ... until" kalıbı → devam et ... -ene kadar
+İkincisi: until'den sonra will gelmez! Aynı if/when kuralı:
+
+❌ until I will be fluent
+✅ until I am fluent
+
+I will keep studying until I am fluent in English.
+Kural genişledi: if / when / until'den sonra will KULLANMA
+
+Soru 3/10
+"He couldn't fix the bug ___ the error message ___ confusing."
+İki boşluk. Connector + to be.You said: because , isbecause , is04:02Claude responded: because doğru ✅ Ama kanka yine aynı hata!Identified temporal inconsistency requiring verb tense alignmentIdentified temporal inconsistency requiring verb tense alignmentbecause doğru ✅ Ama kanka yine aynı hata!
+couldn't = geçmiş → diğer taraf da geçmiş → was
+
+❌ the error message is confusing
+✅ the error message was confusing
+
+He couldn't fix the bug because the error message was confusing.
+Hatırla trick'i: couldn't = was, can't = is
+Az önce söylemiştik bunu, bu sefer kafana kazı! 🔥
+
+Soru 4/10
+"___ the project ___ ready, we must ___ present it to the client."
+Üç boşluk. Connector + to be + to meselesi.You said: until the project is readyuntil the project is ready04:03Claude responded: is doğru ✅ Ama connector'da düşün tekrar:Evaluated grammar and identified incorrect connector choiceEvaluated grammar and identified incorrect connector choiceis doğru ✅ Ama connector'da düşün tekrar:
+"Until the project is ready, we must present it" → proje hazır olana kadar sunmalıyız? Tuhaf, hazır olmadan sunmak mantıksız.
+Doğru anlam: proje hazır olduğunda sunmalıyız → when
+When the project is ready, we must present it to the client.
+
+until → hazır olana kadar (bekle, yapma)
+when → hazır olduğunda (o zaman yap)
+
+Üçüncü boşluk kaldı: "we must ___ present"
+to var mı yok mu?You said: yokyok04:04Claude responded: ✅ must → to yok!Validated grammatical observation regarding modal verb syntaxValidated grammatical observation regarding modal verb syntax✅ must → to yok!
+When the project is ready, we must present it to the client.
+
+Soru 5/10
+"They ___ excited ___ they ___ going to a concert tomorrow."
+Üç boşluk. To be + connector + to be.You said: are because they will beare because they will be04:04Claude responded: are ve because doğru ✅✅ Ama sonuncusu:Evaluated grammar nuances and natural phrasing alternativesEvaluated grammar nuances and natural phrasing alternativesare ve because doğru ✅✅ Ama sonuncusu:
+"Going to a concert tomorrow" → bu planlanmış bir olay. Yarın konsere gidiyorlar (plan var, bilet alınmış) → are
+
+✅ they are going (planlanmış, kesin)
+⚠️ they will be going (doğru ama daha az doğal)
+
+They are excited because they are going to a concert tomorrow.
+İngilizce'de planlanmış gelecek için are + -ing kullanılır:
+
+I am meeting my friend tomorrow → yarın arkadaşımla buluşacağım (plan var)
+They are going to a concert → konsere gidecekler (bilet alınmış)
+We are leaving at 8 → saat 8'de çıkıyoruz (plan var)
+
+will be yanlış değil ama will daha çok belirsiz gelecek için:
+
+I will probably go → belki gideceğim
+
+
+Soru 6/10
+"I didn't talk to anyone ___ I ___ very angry."
+İki boşluk. Connector + to be.You said: because i ambecause i am04:05Claude responded: because doğru ✅ Ama kankaaaa!Identified tense inconsistency requiring grammatical correctionIdentified tense inconsistency requiring grammatical correctionbecause doğru ✅ Ama kankaaaa! 😄
+didn't = geçmiş → diğer taraf da geçmiş → was
+
+❌ I am very angry (şimdi)
+✅ I was very angry (geçmişte)
+
+I didn't talk to anyone because I was very angry.
+Üçüncü kez aynı hata! Artık kafana dövme yaptır:
+👉 didn't/couldn't gördün → was/were yaz
+
+She couldn't sleep → music was loud ✅
+He couldn't fix → message was confusing ✅
+I didn't talk → I was angry ✅
+
+
+Soru 7/10
+"I need ___ learn English ___ I can ___ get a better job."
+Üç boşluk. To + connector + to meselesi.You said: to, becauseto, because04:07Claude responded: İlk ikisi doğru ✅✅Validated grammar answers and anticipated further responseValidated grammar answers and anticipated further responseİlk ikisi doğru ✅✅
+
+need + learn = iki fiil → to var ✅
+neden öğrenmeliyim → iş için → because ✅
+
+Üçüncü boşluk kaldı: "I can ___ get"
+to var mı yok mu?You said: yok gibiyok gibi04:07Claude responded: ✅ can → to yok!Validated grammatical correctness of Turkish responseValidated grammatical correctness of Turkish response✅ can → to yok!
+I need to learn English because I can get a better job.
+Üçünü de doğru yaptın! 🔥
+
+Soru 8/10
+"___ I ___ younger, I didn't understand the value of education."
+İki boşluk. Connector + to be.You said: when i waswhen i was04:08Claude responded: ✅✅ Tam doğru!Validated grammatical construction and verb conjugationValidated grammatical construction and verb conjugation✅✅ Tam doğru!
+
+when → gençliğimde, zaman bildirimi ✅
+was → I + geçmiş → was ✅
+Ve dikkat et: "didn't" gördün → diğer tarafta was yazdın → zaman uyumu doğru! 🔥
+
+When I was younger, I didn't understand the value of education.
+
+Soru 9/10
+"Don't push the code ___ you ___ sure it works."
+İki boşluk. Connector + to be.You said: until you areuntil you are04:10Claude responded: ✅✅ Mükemmel!Validated grammatical correctness of phrase structureValidated grammatical correctness of phrase structure✅✅ Mükemmel!
+
+"Don't ... until" kalıbı → until ✅
+you + şimdi → are ✅
+until'den sonra will yok → are doğru ✅
+
+Don't push the code until you are sure it works.
+"Don't ... until" artık sende otomatik! 🔥
+
+Soru 10/10 — Son soru! 🔥
+"If the tests ___ successful, we should ___ deploy the update ___ the users ___ waiting."
+Dört boşluk. To be + to meselesi + connector + to be. Tam cümle yaz.You said: were successful, we should deploy the update because the users are waitingwere successful, we should deploy the update because the users are waiting04:12Claude responded: Çok yakın!Analyzed conditional grammar and corrected verb tense errorAnalyzed conditional grammar and corrected verb tense errorÇok yakın! should → to yok ✅, because ✅, users are ✅
+Ama ilk boşlukta:
+If ile başlıyor → bu bir koşul, şimdi/gelecek hakkında → are
+
+❌ If the tests were successful (geçmiş)
+✅ If the tests are successful (şimdi/gelecek koşul)
+
+"were" olsaydı → testler geçmişte başarılıydı demek. Ama cümle gelecekteki bir plan hakkında: testler başarılı olursa deploy edeceğiz.
+If the tests are successful, we should deploy the update because the users are waiting.
+Hatırla: if + simple present → are/is, was/were değil.
+
+Final Quiz 2 Sonucu
+7/10 doğru 🎯🔥
+QuizSkorFinal 16/10Final 27/10 ✅
+Gelişme var! Artık güçlü tarafların:
+✅ to kuralı → hatasız
+
+✅ because/when/if/until seçimi → çoğunlukla doğru
+
+✅ "Don't ... until" kalıbı → oturmuş
+
+✅ tekil/çoğul → oturmuş
+Tek kalan sorun:
+⚠️ Zaman uyumu → didn't/couldn't gördüğünde was/were yaz
+
+⚠️ if + are → if'den sonra was/were değil are/is
+Hadi yeni konuya geçelim mi? Question forms — soru kurma! 🚀You said: geçelim bakalımgeçelim bakalım04:14Claude responded: QUESTION FORMS — Soru KurmaOrchestrated conversational lesson on English question formationOrchestrated conversational lesson on English question formationQUESTION FORMS — Soru Kurma
+İngilizce'de soru kurmak Türkçe'den çok farklı. Türkçe'de "-mı, -mi" eklersin, bitti. İngilizce'de cümlenin başına yardımcı fiil koyman lazım.
+İki tip soru var:
+
+TİP 1: Yes/No soruları (Evet/Hayır)
+Bunlar basit: cevap ya evet ya hayır.
+Normal cümle → Do/Does başa gelir:
+You like coffee. → Do you like coffee?
+
+She plays games. → Does she play games?
+Kuralı:
+
+I / you / we / they → Do ...?
+He / she / it → Does ...?
+
+Dikkat: does kullanınca fiildeki -s düşer:
+
+She plays games. → Does she play games? (plays değil play)
+
+
+To be ile soru farklı! Do/does kullanmıyorsun, to be'yi başa alıyorsun:
+
+You are tired. → Are you tired?
+She is happy. → Is she happy?
+They were angry. → Were they angry?
+
+Kural basit: to be varsa → başa al, do/does kullanma.
+
+Can/will/should/must ile de aynı: başa al, do/does yok.
+
+You can swim. → Can you swim?
+He will come. → Will he come?
+I should go. → Should I go?
+
+
+Özet:
+Cümle tipiSoru nasıl?ÖrnekNormal fiilDo/Does + özne + fiilDo you play games?To beTo be başa gelirAre you tired?can/will/should/mustBaşa alCan you swim?
+
+Şimdi test ediyorum. Şu cümleleri soruya çevir:
+1. "You are a developer." → soruya çevir
+
+2. "She likes music." → soruya çevir
+
+3. "They can fix the bug." → soruya çevirYou said: are you a developer, does she like music, can they fix the bugare you a developer, does she like music, can they fix the bug04:31Claude responded: ✅✅✅ Üçü de mükemmel!Validated three question transformation patterns systematicallyValidated three question transformation patterns systematically✅✅✅ Üçü de mükemmel! 🔥
+
+to be → başa al → Are you a developer? ✅
+she + normal fiil → Does she like (-s düştü) ✅
+can → başa al → Can they fix the bug? ✅
+
+Bir seferde üçünü de doğru yaptın, mantık oturmuş.
+
+TİP 2: WH- soruları (Bilgi soruları)
+Bunlar "evet/hayır" ile cevaplanmaz. Bilgi istiyorsun.
+What = ne
+
+Where = nerede
+
+When = ne zaman
+
+Why = neden
+
+Who = kim
+
+How = nasıl
+Yapı basit: WH + yes/no soru yapısı
+
+Do you like coffee? → What do you like?
+Are you going? → Where are you going?
+Does she work? → Where does she work?
+Can you come? → When can you come?
+
+Örnekler:
+What do you do? → Ne iş yapıyorsun?
+
+Where do you live? → Nerede yaşıyorsun?
+
+Why are you tired? → Neden yorgunsun?
+
+How does it work? → Nasıl çalışıyor?
+
+Who is he? → O kim?
+
+When will you come? → Ne zaman geleceksin?
+
+Hadi test. Şu cevaplara uygun soru kur:
+1. Cevap: "I live in Istanbul." → Where ile soru kur
+
+2. Cevap: "Because I was tired." → Why ile soru kur
+
+3. Cevap: "She is my sister." → Who ile soru kurYou said: where do you live, why are you late, who is shewhere do you live, why are you late, who is she05:13Claude responded: ✅✅✅ Üçü de gramer olarak doğru!Validated grammatical correctness across three question-answer pairsValidated grammatical correctness across three question-answer pairs✅✅✅ Üçü de gramer olarak doğru! 🔥
+
+Where do you live? → do + you + fiil ✅
+Why are you late? → are başa geldi ✅
+Who is she? → is başa geldi ✅
+
+İkincide küçük bir not: cevap "Because I was tired" idi, sen "late" sordun. Çalışır ama birebir eşleşen soru şu olurdu:
+Why were you tired? → Because I was tired. (was → geçmiş, zaman uyumu da doğru)
+Ama gramer yapısı tam doğru, önemli olan o.
+
+Birkaç tane daha. Bu sefer ben cevap veriyorum, sen soruyu kur:
+4. Cevap: "I work at a tech company." → Where ile soru kur
+
+5. Cevap: "It works by using an API." → How ile soru kur
+
+6. Cevap: "I will come tomorrow." → When ile soru kurYou said: where are you company, how is it fixed, when will you comewhere are you company, how is it fixed, when will you come05:16Claude responded: Üçüncü doğru!Evaluated grammar errors across three question constructionsEvaluated grammar errors across three question constructionsÜçüncü doğru! Ama ilk ikisinde hatalar var:
+
+4. Cevap: "I work at a tech company."
+Sen yazdın: "Where are you company" ❌
+"work" normal bir fiil, to be değil → do kullan:
+
+❌ Where are you company
+✅ Where do you work?
+
+Hatırla: to be varsa → are/is başa gelir. Normal fiil varsa → do/does başa gelir.
+Cevaptaki fiil "work" → normal fiil → do
+
+5. Cevap: "It works by using an API."
+Sen yazdın: "How is it fixed" ❌
+İki hata:
+
+"works" normal fiil, to be değil → does kullan (it → does)
+"fixed" değil "work" soruyorsun
+❌ How is it fixed
+✅ How does it work?
+
+it + normal fiil → does. Ve does kullanınca works → work (-s düşer)
+
+6. "When will you come?" ✅ will → başa al, mükemmel!
+
+Kural tekrar:
+Soruyu kurarken cevaptaki fiili bul:
+
+Fiil am/is/are/was/were → başa al
+Fiil can/will/should/must → başa al
+Fiil başka bir şey (work, play, like, live) → do/does ekle
+
+Hadi tekrar deneyelim:
+7. Cevap: "He plays football every day." → What ile soru kur
+
+8. Cevap: "They are from Germany." → Where ile soru kurYou said: what is plays football, where are they fromwhat is plays football, where are they from05:21Claude responded: İkincisi mükemmel!Evaluated question formation accuracy and grammar usageEvaluated question formation accuracy and grammar usageİkincisi mükemmel! Birincide hata var:
+
+7. Cevap: "He plays football every day."
+"plays" normal fiil → to be değil → does kullan:
+
+❌ What is plays football
+✅ What does he play every day?
+
+He + normal fiil → does. Ve -s düşer: plays → play.
+
+8. "Where are they from?" ✅ to be → başa al → perfect!
+
+Kanka seni yakalayan hep aynı yer: normal fiil ile to be'yi karıştırmak.
+Soru kurmadan önce kendine sor:
+👉 Cevaptaki fiil ne?
+
+is/am/are/was/were → başa al
+can/will/should/must → başa al
+Başka her şey (play, work, like, live, eat) → do/does ekle
+
+Trick: cevabı oku, fiili bul, ona göre soru kur.
+Hadi iki tane daha:
+9. Cevap: "I eat breakfast at 8." → When ile soru kur
+
+10. Cevap: "She is a doctor." → What ile soru kur (ne iş yapıyor?)You said: when do you eat breakfast ?when do you eat breakfast ?, what does she do05:24Claude responded: ✅✅ İkisi de doğru!Validated question-answer pairs for grammatical accuracyValidated question-answer pairs for grammatical accuracy✅✅ İkisi de doğru! 🔥🔥
+
+When do you eat breakfast? → eat normal fiil → do ✅
+What does she do? → Bu çok doğal bir soru! İş sormak için İngilizce'de en yaygın soru bu ✅
+
+Kanka bak az önce hata yapıyordun, şimdi art arda doğru yapıyorsun. Fark ettim: cevaptaki fiili bulunca doğru yapıyorsun, bulmayınca karıştırıyorsun.
+
+Şimdi geçmiş zaman sorularını da öğrenelim:
+GEÇMİŞ ZAMAN SORULARI
+Normal fiil + geçmiş → Did kullan:
+
+You played games. → Did you play games?
+She worked late. → Did she work late?
+
+Dikkat: did kullanınca fiil yalın hale döner:
+
+❌ Did you played
+✅ Did you play
+
+WH ile:
+
+What did you eat? → Ne yedin?
+Where did she go? → Nereye gitti?
+Why did they leave? → Neden gittiler?
+
+Herkes için aynı: I/you/he/she/we/they → hep did

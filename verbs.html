@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+<title>English Monk — Temel</title>
+<meta name="theme-color" content="#eeece5" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+<link rel="apple-touch-icon" href="assets/logo_monk.png" />
+<script>/* tema flash'ı önle */(function(){try{var s=JSON.parse(localStorage.getItem("monk")||"{}");document.documentElement.setAttribute("data-theme",s.theme||"light");}catch(e){}})();</script>
+<link rel="stylesheet" href="css/theme.css" />
+<style>
+.seg{display:flex;gap:5px;margin-bottom:14px;background:var(--surface-2);padding:4px;border-radius:13px;border:1px solid var(--border);}
+.seg-btn{flex:1;padding:9px 4px;border:none;background:none;color:var(--muted);font-size:13px;font-weight:600;border-radius:9px;cursor:pointer;}
+.seg-btn.on{background:var(--surface);color:var(--accent);box-shadow:var(--shadow);}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin:2px 2px 12px;}
+.legend b{font-weight:700;}
+.vtable{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.vhead,.vrow{display:grid;grid-template-columns:1fr 1.2fr .95fr .95fr;align-items:center;}
+.vhead>span{padding:9px 8px;font-size:10.5px;color:var(--muted);font-weight:700;background:var(--surface-2);text-transform:uppercase;letter-spacing:.3px;}
+.vrow>span{padding:9px 8px;font-size:13px;border-top:1px solid var(--border);word-break:break-word;}
+.vrow .v1{font-weight:700;color:var(--strong);}
+.vrow .trc{color:var(--muted);font-size:12.5px;}
+.irr{color:var(--accent);font-weight:600;}
+.reg{color:var(--green);}
+.scard{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:12px;}
+.scard-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
+.scard-v1{font-size:17px;font-weight:800;color:var(--strong);}
+.scard-tr{color:var(--muted);font-size:14px;}
+.scard-v2{font-size:11px;color:var(--muted);margin-left:auto;background:var(--surface-2);padding:2px 8px;border-radius:999px;}
+.sent{padding:8px 10px;background:var(--surface-2);border-radius:10px;margin-top:7px;font-size:14px;}
+.sent .who{display:inline-block;min-width:26px;font-weight:800;color:var(--accent);font-size:12px;}
+.sent .en{color:var(--text);}
+.sent .tr{color:var(--muted);margin-top:2px;padding-left:26px;font-size:13px;}
+.prow{display:flex;justify-content:flex-end;margin-bottom:12px;}
+.ptoggle{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:7px 12px;cursor:pointer;}
+.ptoggle.on{color:var(--accent);border-color:var(--accent);background:var(--accent-soft);}
+.q{background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);padding:12px 14px;margin-bottom:9px;cursor:default;}
+.q-en{font-size:15px;color:var(--strong);font-weight:600;}
+.q-tr{font-size:13px;color:var(--muted);margin-top:3px;}
+.practice .q{cursor:pointer;}
+.practice .q-en{filter:blur(6px);transition:filter .15s;}
+.practice .q.revealed .q-en{filter:none;}
+.tcard{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:12px;box-shadow:var(--shadow);padding:14px 16px;margin-bottom:12px;}
+.tcard h3{font-size:16px;margin:0 0 3px;}
+.tcard .desc{font-size:13px;color:var(--muted);margin-bottom:9px;}
+.formula{background:var(--surface-2);padding:8px 11px;border-radius:9px;font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--accent);margin-bottom:8px;}
+.tex{font-size:13.5px;padding:3px 0;line-height:1.5;}
+.tex .en{color:var(--strong);font-weight:600;}
+.tex .tr{color:var(--muted);}
+.tsub{margin-top:9px;padding-top:8px;border-top:1px solid var(--border);}
+.tsub b{font-size:12.5px;}
+</style>
+</head>
+<body>
+<header class="appbar">
+  <div class="appbar-inner">
+    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo_monk.png" alt="English Monk" /></a>
+    <div class="appbar-right">
+      <span id="stat" class="stat"></span>
+      <button id="themeBtn" class="icon-btn" aria-label="Tema değiştir"></button>
+    </div>
+  </div>
+</header>
+
+<main class="view">
+  <div class="seg" id="seg">
+    <button class="seg-btn" data-s="fiiller">Fiiller</button>
+    <button class="seg-btn" data-s="cumleler">Cümleler</button>
+    <button class="seg-btn" data-s="konusma">Konuşma</button>
+    <button class="seg-btn" data-s="zamanlar">Zamanlar</button>
+  </div>
+  <div id="body"></div>
+</main>
+
+<nav class="tabbar">
+  <a class="tab" href="index.html?tab=kelimeler"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span><span>Kelimeler</span></a>
+  <a class="tab" href="index.html?tab=konular"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C10 4.5 6.5 4.5 4 5.5v13c2.5-1 6-1 8 .5 2-1.5 5.5-1.5 8-.5v-13c-2.5-1-6-1-8 .5Z"/><path d="M12 6v13"/></svg></span><span>Konular</span></a>
+  <a class="tab active" href="verbs.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M10 4v16"/></svg></span><span>Temel</span></a>
+  <a class="tab" href="basics.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></span><span>Basics</span></a>
+  <a class="tab" href="commons.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><span>Sözlük</span></a>
+  <a class="tab" href="arena.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg></span><span>Arena</span></a>
+</nav>
+
+<script src="data/verbs.js"></script>
+<script src="data/speaking.js"></script>
+<script>
+(function(){
+  const body=document.getElementById("body");
+  const seg=document.getElementById("seg");
+  const statEl=document.getElementById("stat");
+  const themeBtn=document.getElementById("themeBtn");
+
+  const SVG=p=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>';
+  const ICON_SEARCH='<span class="search-ico">'+SVG('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>')+'</span>';
+  const ICON_SUN=SVG('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>');
+  const ICON_MOON=SVG('<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/>');
+
+  const verbs=window.MONK_VERBS||[];
+  const catLabels=window.MONK_VERB_CATS||{};
+  const speaking=window.MONK_SPEAKING||[];
+
+  let store={};try{store=JSON.parse(localStorage.getItem("monk")||"{}");}catch(e){}
+  const st={sub:store.sub||"fiiller",theme:store.theme||"light",vSearch:"",vCat:"all",sSearch:"",sCat:"all",practice:false};
+  const esc=s=>(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const save=()=>{try{const p=JSON.parse(localStorage.getItem("monk")||"{}");p.sub=st.sub;p.theme=st.theme;localStorage.setItem("monk",JSON.stringify(p));}catch(e){}};
+
+  function applyTheme(t){st.theme=t;document.documentElement.setAttribute("data-theme",t);
+    themeBtn.innerHTML=t==="dark"?ICON_SUN:ICON_MOON;
+    const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="dark"?"#0e1116":"#eeece5";save();}
+  themeBtn.onclick=()=>applyTheme(st.theme==="dark"?"light":"dark");
+
+  seg.addEventListener("click",e=>{const b=e.target.closest(".seg-btn");if(b){st.sub=b.dataset.s;save();render();}});
+
+  function render(){
+    [...seg.children].forEach(b=>b.classList.toggle("on",b.dataset.s===st.sub));
+    window.scrollTo(0,0);
+    if(st.sub==="fiiller")renderFiiller();
+    else if(st.sub==="cumleler")renderCumleler();
+    else if(st.sub==="konusma")renderKonusma();
+    else renderZamanlar();
+  }
+
+  const catList=["all",...Array.from(new Set(verbs.map(v=>v.cat)))];
+  function chips(active,onclickAttr){
+    return '<div class="chips" id="chips">'+catList.map(c=>
+      '<button class="chip '+(c===active?"active":"")+'" data-cat="'+esc(c)+'">'+(c==="all"?"Hepsi":esc(catLabels[c]||c))+'</button>').join("")+'</div>';
+  }
+
+  // ---- Fiiller ----
+  function renderFiiller(){
+    const q=st.vSearch.trim().toLowerCase();
+    let list=verbs.filter(v=>(st.vCat==="all"||v.cat===st.vCat)&&
+      (!q||v.v1.toLowerCase().includes(q)||v.tr.toLowerCase().includes(q)||v.v2.toLowerCase().includes(q)||v.v3.toLowerCase().includes(q)));
+    statEl.textContent=list.length+" fiil";
+    body.innerHTML=
+      '<div class="search-wrap">'+ICON_SEARCH+'<input class="searchbar" id="vs" placeholder="Fiil / anlam ara…" value="'+esc(st.vSearch)+'"></div>'+
+      chips(st.vCat)+
+      '<div class="legend"><span><b class="irr">V2/V3 turuncu</b> = düzensiz</span><span><b class="reg">yeşil</b> = düzenli (-ed)</span></div>'+
+      '<div class="vtable"><div class="vhead"><span>Fiil (V1)</span><span>Türkçe</span><span>V2 (geçmiş)</span><span>V3 (part.)</span></div>'+
+      list.map(v=>{const c=v.irr?"irr":"reg";
+        return '<div class="vrow"><span class="v1">'+esc(v.v1)+'</span><span class="trc">'+esc(v.tr)+'</span>'+
+        '<span class="'+c+'">'+esc(v.v2)+'</span><span class="'+c+'">'+esc(v.v3)+'</span></div>';}).join("")+
+      '</div>';
+    wireSearch("vs",val=>{st.vSearch=val;renderFiiller();});
+    wireChips(cat=>{st.vCat=cat;renderFiiller();});
+  }
+
+  // ---- Cümleler ----
+  function renderCumleler(){
+    const q=st.sSearch.trim().toLowerCase();
+    let list=verbs.filter(v=>v.ex&&v.ex.length&&(st.sCat==="all"||v.cat===st.sCat)&&
+      (!q||v.v1.toLowerCase().includes(q)||v.tr.toLowerCase().includes(q)||
+       v.ex.some(e=>(e.en+e.tr).toLowerCase().includes(q))));
+    statEl.textContent=list.length+" fiil";
+    const who=["I","O"];
+    body.innerHTML=
+      '<div class="search-wrap">'+ICON_SEARCH+'<input class="searchbar" id="ss" placeholder="Fiil / cümle ara…" value="'+esc(st.sSearch)+'"></div>'+
+      chips(st.sCat)+
+      (list.length?list.map(v=>
+        '<div class="scard"><div class="scard-head"><span class="scard-v1">'+esc(v.v1)+'</span>'+
+        '<span class="scard-tr">'+esc(v.tr)+'</span><span class="scard-v2">geçmiş: '+esc(v.v2)+'</span></div>'+
+        v.ex.map((e,i)=>'<div class="sent"><span class="en"><span class="who">'+who[i]+'</span>'+esc(e.en)+'</span><div class="tr">'+esc(e.tr)+'</div></div>').join("")+
+        '</div>').join(""):'<div class="empty">Eşleşen fiil yok.</div>');
+    wireSearch("ss",val=>{st.sSearch=val;renderCumleler();});
+    wireChips(cat=>{st.sCat=cat;renderCumleler();});
+  }
+
+  // ---- Konuşma ----
+  function renderKonusma(){
+    statEl.textContent="";
+    body.innerHTML=
+      '<div class="prow"><button class="ptoggle '+(st.practice?"on":"")+'" id="pt">'+
+      (st.practice?"👁️ İngilizceyi göster":"🙈 Pratik: İngilizceyi gizle")+'</button></div>'+
+      '<div class="'+(st.practice?"practice":"")+'" id="qwrap">'+
+      speaking.map(g=>'<div class="section-title">'+esc(g.group)+'</div>'+
+        g.items.map(it=>'<div class="q"><div class="q-en">'+esc(it.en)+'</div><div class="q-tr">'+esc(it.tr)+'</div></div>').join("")
+      ).join("")+'</div>';
+    document.getElementById("pt").onclick=()=>{st.practice=!st.practice;renderKonusma();};
+    if(st.practice)document.querySelectorAll("#qwrap .q").forEach(q=>q.onclick=()=>q.classList.toggle("revealed"));
+  }
+
+  // ---- Zamanlar ----
+  function renderZamanlar(){
+    statEl.textContent="";
+    const ex=(en,tr)=>'<div class="tex"><span class="en">'+en+'</span> <span class="tr">— '+tr+'</span></div>';
+    body.innerHTML=
+      '<div class="tcard" style="border-left-color:#3a86c8"><h3 style="color:#3a86c8">Simple Present — geniş/şimdiki zaman</h3>'+
+      '<div class="desc">Her gün, rutin, alışkanlık</div>'+
+      '<div class="formula">I/you/we/they + fiil · he/she/it + fiil<b>+s</b></div>'+
+      ex("I play games every day.","Her gün oyun oynarım.")+ex("She plays games every day.","Her gün oyun oynar.")+
+      '<div class="tsub"><b>Olumsuz:</b> don\'t / doesn\'t + fiil'+ex("I don't like coffee.","Kahve sevmem.")+'</div>'+
+      '<div class="tsub"><b>Soru:</b> Do/Does + özne + fiil'+ex("Do you play games?","Oyun oynar mısın?")+'</div>'+
+      '<div class="desc" style="margin-top:8px">İpucu: every day, always, usually, sometimes, never</div></div>'+
+
+      '<div class="tcard" style="border-left-color:var(--accent)"><h3 style="color:var(--accent)">Simple Past — geçmiş zaman</h3>'+
+      '<div class="desc">Dün, geçen hafta, olmuş bitmiş</div>'+
+      '<div class="formula">Herkes + fiil<b>+ed</b> · düzensiz: go→went, eat→ate</div>'+
+      ex("I played games yesterday.","Dün oyun oynadım.")+ex("He went to the store.","Mağazaya gitti.")+
+      '<div class="tsub"><b>Olumsuz:</b> didn\'t + yalın fiil'+ex("I didn't go to work.","İşe gitmedim.")+'</div>'+
+      '<div class="tsub"><b>Soru:</b> Did + özne + yalın fiil'+ex("Did you eat breakfast?","Kahvaltı yaptın mı?")+'</div>'+
+      '<div class="desc" style="margin-top:8px">İpucu: yesterday, last week, ago, in 2020</div></div>'+
+
+      '<div class="tcard" style="border-left-color:var(--green)"><h3 style="color:var(--green)">Simple Future — gelecek zaman</h3>'+
+      '<div class="desc">Yarın, gelecekte olacak</div>'+
+      '<div class="formula">Herkes + will + yalın fiil</div>'+
+      ex("I will play games tomorrow.","Yarın oyun oynayacağım.")+ex("She will start a new job.","Yeni işe başlayacak.")+
+      '<div class="tsub"><b>Olumsuz:</b> won\'t + fiil'+ex("I won't come tomorrow.","Yarın gelmeyeceğim.")+'</div>'+
+      '<div class="tsub"><b>Soru:</b> Will + özne + fiil'+ex("Will you come tomorrow?","Yarın gelecek misin?")+'</div>'+
+      '<div class="desc" style="margin-top:8px">İpucu: tomorrow, next week, soon, later</div></div>'+
+
+      '<div class="tcard" style="border-left-color:#7f77dd"><h3 style="color:#7f77dd">Past Participle (V3) ne işe yarar?</h3>'+
+      '<div class="desc">have/has ile → present perfect (yaptım ve etkisi sürüyor)</div>'+
+      '<div class="formula">have/has + V3 (3. hal)</div>'+
+      ex("I have eaten breakfast.","Kahvaltı yaptım.")+ex("She has gone to work.","İşe gitti (şu an orada).")+
+      ex("He has never been to Turkey.","Hiç Türkiye'ye gitmemiş.")+
+      '<div class="desc" style="margin-top:9px">Passive (edilgen) cümlelerde de kullanılır:</div>'+
+      ex("The bug was fixed.","Bug düzeltildi.")+ex("The email was sent.","E-posta gönderildi.")+'</div>';
+  }
+
+  // ---- yardımcılar ----
+  function wireSearch(id,cb){const el=document.getElementById(id);if(!el)return;
+    el.addEventListener("input",e=>{const c=e.target.selectionStart;cb(e.target.value);
+      const n=document.getElementById(id);if(n){n.focus();n.setSelectionRange(c,c);}});}
+  function wireChips(cb){const w=document.getElementById("chips");if(!w)return;
+    w.addEventListener("click",e=>{const c=e.target.closest(".chip");if(c)cb(c.dataset.cat);});}
+
+  applyTheme(st.theme);
+  render();
+})();
+</script>
+</body>
+</html>
