@@ -2,15 +2,23 @@
 <html lang="tr" data-theme="light">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>English Monk — Arena</title>
+<meta name="description" content="Botlara karşı canlı İngilizce kelime yarışması — farklı konularda odalar, hız puanı, hatalarını tekrar et." />
+<meta property="og:title" content="English Monk — Arena" />
+<meta property="og:description" content="Botlara karşı canlı İngilizce kelime yarışması — farklı konularda odalar, hız puanı, hatalarını tekrar et." />
+<meta property="og:image" content="assets/icon-512.png" />
+<meta property="og:type" content="website" />
+<meta name="mobile-web-app-capable" content="yes" />
+<link rel="manifest" href="manifest.webmanifest" />
 <meta name="theme-color" content="#eeece5" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
-<link rel="apple-touch-icon" href="assets/logo_monk.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <script>(function(){try{var s=JSON.parse(localStorage.getItem("monk")||"{}");document.documentElement.setAttribute("data-theme",s.theme||"light");}catch(e){}})();</script>
 <link rel="stylesheet" href="css/theme.css" />
+<script src="js/common.js"></script>
 <style>
 .room{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:12px;}
 .room-tag{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--accent);}
@@ -61,7 +69,7 @@
 <body>
 <header class="appbar">
   <div class="appbar-inner">
-    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo_monk.png" alt="English Monk" /></a>
+    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo-sm.png" width="168" height="84" alt="English Monk" /></a>
     <div class="appbar-right">
       <span id="stat" class="stat"></span>
       <button id="themeBtn" class="icon-btn" aria-label="Tema değiştir"></button>
@@ -126,11 +134,12 @@
     if(topic.kind==="basics")return shuffle([...topic.g.items]).slice(0,n).map(w=>{
       const rev=Math.random()<0.5,f=rev?"en":"tr";
       const pool=topic.g.items.length>=8?topic.g.items:bFlat;
-      return{prompt:rev?w.tr:w.en,sub:rev?"İngilizcesi?":"Türkçesi?",correct:w[f],options:opts4(w[f],pool,f)};});
-    if(topic.kind==="vpast")return shuffle([...verbs]).slice(0,n).map(v=>({prompt:v.v1,sub:esc(v.tr)+" — geçmiş hali (V2)",correct:v.v2,options:opts4(v.v2,verbs,"v2")}));
-    if(topic.kind==="vmean")return shuffle([...verbs]).slice(0,n).map(v=>({prompt:v.v1,sub:"Türkçe anlamı?",correct:v.tr,options:opts4(v.tr,verbs,"tr")}));
-    if(topic.kind==="centr")return shuffle([...commons]).slice(0,n).map(w=>({prompt:w.en,sub:"Türkçesi?"+(w.pr?" · okunuş: "+w.pr:""),correct:w.tr,options:opts4(w.tr,commons,"tr")}));
+      return{prompt:rev?w.tr:w.en,sub:rev?"İngilizcesi?":"Türkçesi?",correct:w[f],say:rev?"":w.en,options:opts4(w[f],pool,f)};});
+    if(topic.kind==="vpast")return shuffle([...verbs]).slice(0,n).map(v=>({prompt:v.v1,sub:esc(v.tr)+" — geçmiş hali (V2)",correct:v.v2,say:v.v1,options:opts4(v.v2,verbs,"v2")}));
+    if(topic.kind==="vmean")return shuffle([...verbs]).slice(0,n).map(v=>({prompt:v.v1,sub:"Türkçe anlamı?",correct:v.tr,say:v.v1,options:opts4(v.tr,verbs,"tr")}));
+    if(topic.kind==="centr")return shuffle([...commons]).slice(0,n).map(w=>({prompt:w.en,sub:"Türkçesi?"+(w.pr?" · okunuş: "+w.pr:""),correct:w.tr,say:w.en,options:opts4(w.tr,commons,"tr")}));
     if(topic.kind==="ctren")return shuffle([...commons]).slice(0,n).map(w=>({prompt:w.tr,sub:"İngilizcesi?",correct:w.en,options:opts4(w.en,commons,"en")}));
+    if(topic.kind==="mistakes")return shuffle(MonkMistakes.list()).slice(0,n).map(q=>({...q,options:shuffle([...q.options])}));
     // karışık: her soru rastgele bir konudan
     const qs=[];for(let i=0;i<n;i++){const t=topics[Math.floor(Math.random()*topics.length)];const q=makeQs(t,1)[0];q.sub=q.sub+" · "+esc(t.name);qs.push(q);}
     return qs;
@@ -156,6 +165,8 @@
       if(topic.kind==="basics")nq=Math.min(nq,topic.g.items.length);
       return{no:ri(100,999),topic,nBots,pre:ri(1,Math.min(3,nBots)),nq,sec:ri(6,10)};
     });
+    const mc=MonkMistakes.count();
+    if(mc>=5){const nb=ri(3,5);rooms.unshift({no:ri(100,999),topic:{name:"Hatalarım ("+mc+")",kind:"mistakes"},nBots:nb,pre:ri(1,Math.min(3,nb)),nq:Math.min(20,mc),sec:ri(7,10)});}
     view.innerHTML=
       '<div class="section-title">Açık odalar</div>'+
       rooms.map((r,i)=>'<div class="room"><div class="room-tag">Canlı</div>'+
@@ -219,7 +230,7 @@
       '<div class="timerbar"><div id="tb" style="width:100%"></div></div>'+
       '<div style="text-align:center;margin:8px 0 14px">'+
       '<div style="font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);font-weight:600">'+esc(m.room.topic.name)+'</div>'+
-      '<div style="font-size:27px;font-weight:800;color:var(--strong);margin:6px 0 2px">'+esc(q.prompt)+'</div>'+
+      '<div style="font-size:27px;font-weight:800;color:var(--strong);margin:6px 0 2px">'+esc(q.prompt)+(q.say?sayBtn(q.say).replace('class="say"','class="say lg"'):"")+'</div>'+
       '<div style="color:var(--muted);font-size:13px">'+q.sub+'</div></div>'+
       '<div style="display:grid;gap:10px" id="qopts">'+
       q.options.map((o,i)=>'<button class="btn qopt" data-i="'+i+'">'+esc(o)+'</button>').join("")+'</div>'+
@@ -247,7 +258,7 @@
     const m=st.match,q=m.qs[m.i];
     m.revealed=true;clearAll();
     const myOk=m.pick===q.correct;
-    if(myOk)m.players[0].score+=pts(m.pickT);
+    if(myOk){m.players[0].score+=pts(m.pickT);MonkMistakes.remove(q);}else MonkMistakes.add(q);
     m.history.push({prompt:q.prompt,sub:q.sub,correct:q.correct,pick:m.pick,ok:myOk});
     m.players.forEach((p,i)=>{
       if(!p.me){if(p.ok)p.score+=pts(p.t);

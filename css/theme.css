@@ -23,7 +23,7 @@ html,body{margin:0;background:var(--bg);color:var(--text);
   border-bottom:1px solid var(--border);padding-top:env(safe-area-inset-top);}
 .appbar-inner{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;}
 .brand{display:inline-flex;align-items:center;background:var(--logo-bg);padding:var(--logo-pad);border-radius:10px;}
-.logo-img{height:28px;display:block;}
+.logo-img{height:28px;width:auto;display:block;}
 .appbar-right{display:flex;align-items:center;gap:10px;}
 .stat{font-size:13px;color:var(--muted);}
 .icon-btn{background:none;border:none;cursor:pointer;padding:6px;line-height:1;border-radius:10px;color:var(--muted);}
@@ -114,3 +114,11 @@ html,body{margin:0;background:var(--bg);color:var(--text);
 .tab .ico{display:flex;align-items:center;justify-content:center;}
 .tab .ico svg{width:25px;height:25px;}
 .tab.active{color:var(--accent);}
+/* sesli telaffuz butonu (js/common.js → sayBtn) */
+.say{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;flex:none;
+  border:none;background:var(--accent-soft);color:var(--accent);border-radius:50%;cursor:pointer;
+  padding:0;margin-left:6px;vertical-align:middle;}
+.say svg{width:15px;height:15px;}
+.say:active{transform:scale(.92);}
+.say.lg{width:38px;height:38px;}
+.say.lg svg{width:20px;height:20px;}

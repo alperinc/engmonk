@@ -2,22 +2,30 @@
 <html lang="tr" data-theme="light">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>English Monk</title>
+<meta name="description" content="Günlük İngilizce çalışma notların, kelimeler ve konular — English Monk." />
+<meta property="og:title" content="English Monk" />
+<meta property="og:description" content="Günlük İngilizce çalışma notların, kelimeler ve konular — English Monk." />
+<meta property="og:image" content="assets/icon-512.png" />
+<meta property="og:type" content="website" />
+<meta name="mobile-web-app-capable" content="yes" />
+<link rel="manifest" href="manifest.webmanifest" />
 <meta name="theme-color" content="#eeece5" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Monk" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
-<link rel="apple-touch-icon" href="assets/logo_monk.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <script>/* tema flash'ı önle */(function(){try{var s=JSON.parse(localStorage.getItem("monk")||"{}");document.documentElement.setAttribute("data-theme",s.theme||"light");}catch(e){}})();</script>
 <link rel="stylesheet" href="css/theme.css" />
+<script src="js/common.js"></script>
 </head>
 <body>
 <header class="appbar">
   <div class="appbar-inner">
-    <span class="brand"><img class="logo-img" src="assets/logo_monk.png" alt="English Monk" /></span>
+    <span class="brand"><img class="logo-img" src="assets/logo-sm.png" width="168" height="84" alt="English Monk" /></span>
     <div class="appbar-right">
       <span id="stat" class="stat"></span>
       <button id="themeBtn" class="icon-btn" aria-label="Tema değiştir"></button>
@@ -131,8 +139,8 @@
       if(c){state.typeFilter=c.dataset.type;renderWords();}});
   }
   function wordCard(w){
-    const exs=(w.examples||[]).map(ex=>'<div class="ex"><div class="en">'+esc(ex.en)+'</div><div class="tr">'+esc(ex.tr)+'</div></div>').join("");
-    return '<div class="word"><div class="word-head"><span class="word-term">'+esc(w.word)+'</span>'+
+    const exs=(w.examples||[]).map(ex=>'<div class="ex"><div class="en">'+esc(ex.en)+sayBtn(ex.en)+'</div><div class="tr">'+esc(ex.tr)+'</div></div>').join("");
+    return '<div class="word"><div class="word-head"><span class="word-term">'+esc(w.word)+'</span>'+sayBtn(w.word.replace(/\(.*?\)/g,"").replace(/\s*\/\s*/g,", "))+
       '<span class="badge '+slug(w.type)+'">'+esc(w.type)+'</span></div>'+
       '<p class="word-meaning">'+esc(w.meaning)+'</p>'+(exs?'<div class="examples">'+exs+'</div>':"")+
       (w.note?'<div class="word-note">'+ICON_TIP+esc(w.note)+'</div>':"")+

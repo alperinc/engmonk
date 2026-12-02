@@ -2,15 +2,23 @@
 <html lang="tr" data-theme="light">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>English Monk — Basics</title>
+<meta name="description" content="İngilizce temeller: aylar, günler, sayılar, zamirler, edatlar ve daha fazlası — sesli telaffuz ve quiz." />
+<meta property="og:title" content="English Monk — Basics" />
+<meta property="og:description" content="İngilizce temeller: aylar, günler, sayılar, zamirler, edatlar ve daha fazlası — sesli telaffuz ve quiz." />
+<meta property="og:image" content="assets/icon-512.png" />
+<meta property="og:type" content="website" />
+<meta name="mobile-web-app-capable" content="yes" />
+<link rel="manifest" href="manifest.webmanifest" />
 <meta name="theme-color" content="#eeece5" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
-<link rel="apple-touch-icon" href="assets/logo_monk.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <script>(function(){try{var s=JSON.parse(localStorage.getItem("monk")||"{}");document.documentElement.setAttribute("data-theme",s.theme||"light");}catch(e){}})();</script>
 <link rel="stylesheet" href="css/theme.css" />
+<script src="js/common.js"></script>
 <style>
 .seg{display:flex;gap:5px;margin-bottom:14px;background:var(--surface-2);padding:4px;border-radius:13px;border:1px solid var(--border);}
 .seg-btn{flex:1;padding:9px 4px;border:none;background:none;color:var(--muted);font-size:13px;font-weight:600;border-radius:9px;cursor:pointer;}
@@ -27,7 +35,7 @@
 <body>
 <header class="appbar">
   <div class="appbar-inner">
-    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo_monk.png" alt="English Monk" /></a>
+    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo-sm.png" width="168" height="84" alt="English Monk" /></a>
     <div class="appbar-right">
       <span id="stat" class="stat"></span>
       <button id="themeBtn" class="icon-btn" aria-label="Tema değiştir"></button>
@@ -87,7 +95,7 @@
   // ---- Liste ----
   function table(items){
     return '<div class="wtable"><div class="whead"><span>İngilizce</span><span>Türkçe</span><span>Okunuş</span></div>'+
-      items.map(w=>'<div class="wrow"><span class="en">'+esc(w.en)+'</span><span class="tr">'+esc(w.tr)+'</span><span class="pr">'+esc(w.pr)+'</span></div>').join("")+'</div>';
+      items.map(w=>'<div class="wrow"><span class="en">'+esc(w.en)+sayBtn(w.en)+'</span><span class="tr">'+esc(w.tr)+'</span><span class="pr">'+esc(w.pr)+'</span></div>').join("")+'</div>';
   }
   function renderListe(){
     const q=st.search.trim().toLowerCase();
@@ -120,7 +128,7 @@
       const same=flat.filter(x=>x.group===w.group&&x[f]!==correct);
       const opts=new Set([correct]);let g=0;
       while(opts.size<4&&g++<200){const src=same.length>=3?same:flat;const o=src[Math.floor(Math.random()*src.length)][f];if(o&&o!==correct)opts.add(o);}
-      return {prompt,sub,correct,options:shuffle([...opts])};
+      return {prompt,sub,correct,say:rev?"":w.en,options:shuffle([...opts])};
     });
     st.quiz={qs,i:0,score:0,answered:false,wrong:[]};
   }
@@ -141,7 +149,7 @@
     body.innerHTML='<div class="quiz-wrap"><div class="quiz-progress"><div style="width:'+pct+'%"></div></div>'+
       '<div class="quiz-count">'+(qz.i+1)+' / '+qz.qs.length+' · Skor: '+qz.score+'</div>'+
       '<div style="text-align:center;width:100%">'+
-      '<div style="font-size:24px;font-weight:800;color:var(--strong);margin:6px 0 2px">'+esc(q.prompt)+'</div>'+
+      '<div style="font-size:24px;font-weight:800;color:var(--strong);margin:6px 0 2px">'+esc(q.prompt)+(q.say?sayBtn(q.say).replace('class="say"','class="say lg"'):"")+'</div>'+
       '<div style="color:var(--muted);font-size:13px">'+esc(q.sub)+'</div></div>'+
       '<div style="display:grid;gap:10px;width:100%" id="qopts">'+
       q.options.map((o,i)=>'<button class="btn qopt" data-i="'+i+'">'+esc(o)+'</button>').join("")+'</div>'+
@@ -150,7 +158,7 @@
     wrap.querySelectorAll(".qopt").forEach(btn=>btn.onclick=()=>{
       if(qz.answered)return;qz.answered=true;
       const pick=q.options[parseInt(btn.dataset.i,10)];
-      if(pick===q.correct)qz.score++;else qz.wrong.push({prompt:q.prompt,correct:q.correct});
+      if(pick===q.correct){qz.score++;MonkMistakes.remove(q);}else{qz.wrong.push({prompt:q.prompt,correct:q.correct});MonkMistakes.add(q);}
       wrap.querySelectorAll(".qopt").forEach(b=>{b.disabled=true;
         const val=q.options[parseInt(b.dataset.i,10)];
         if(val===q.correct)b.classList.add("know");

@@ -2,15 +2,23 @@
 <html lang="tr" data-theme="light">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>English Monk — Temel</title>
+<meta name="description" content="En çok kullanılan 105 İngilizce fiil: V1/V2/V3, örnek cümleler, konuşma soruları ve zamanlar." />
+<meta property="og:title" content="English Monk — Temel" />
+<meta property="og:description" content="En çok kullanılan 105 İngilizce fiil: V1/V2/V3, örnek cümleler, konuşma soruları ve zamanlar." />
+<meta property="og:image" content="assets/icon-512.png" />
+<meta property="og:type" content="website" />
+<meta name="mobile-web-app-capable" content="yes" />
+<link rel="manifest" href="manifest.webmanifest" />
 <meta name="theme-color" content="#eeece5" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
-<link rel="apple-touch-icon" href="assets/logo_monk.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <script>/* tema flash'ı önle */(function(){try{var s=JSON.parse(localStorage.getItem("monk")||"{}");document.documentElement.setAttribute("data-theme",s.theme||"light");}catch(e){}})();</script>
 <link rel="stylesheet" href="css/theme.css" />
+<script src="js/common.js"></script>
 <style>
 .seg{display:flex;gap:5px;margin-bottom:14px;background:var(--surface-2);padding:4px;border-radius:13px;border:1px solid var(--border);}
 .seg-btn{flex:1;padding:9px 4px;border:none;background:none;color:var(--muted);font-size:13px;font-weight:600;border-radius:9px;cursor:pointer;}
@@ -57,7 +65,7 @@
 <body>
 <header class="appbar">
   <div class="appbar-inner">
-    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo_monk.png" alt="English Monk" /></a>
+    <a class="brand" href="index.html"><img class="logo-img" src="assets/logo-sm.png" width="168" height="84" alt="English Monk" /></a>
     <div class="appbar-right">
       <span id="stat" class="stat"></span>
       <button id="themeBtn" class="icon-btn" aria-label="Tema değiştir"></button>
@@ -141,7 +149,7 @@
       '<div class="legend"><span><b class="irr">V2/V3 turuncu</b> = düzensiz</span><span><b class="reg">yeşil</b> = düzenli (-ed)</span></div>'+
       '<div class="vtable"><div class="vhead"><span>Fiil (V1)</span><span>Türkçe</span><span>V2 (geçmiş)</span><span>V3 (part.)</span></div>'+
       list.map(v=>{const c=v.irr?"irr":"reg";
-        return '<div class="vrow"><span class="v1">'+esc(v.v1)+'</span><span class="trc">'+esc(v.tr)+'</span>'+
+        return '<div class="vrow"><span class="v1">'+esc(v.v1)+sayBtn(v.v1+", "+v.v2.replace("/"," or ")+", "+v.v3)+'</span><span class="trc">'+esc(v.tr)+'</span>'+
         '<span class="'+c+'">'+esc(v.v2)+'</span><span class="'+c+'">'+esc(v.v3)+'</span></div>';}).join("")+
       '</div>';
     wireSearch("vs",val=>{st.vSearch=val;renderFiiller();});
@@ -162,7 +170,7 @@
       (list.length?list.map(v=>
         '<div class="scard"><div class="scard-head"><span class="scard-v1">'+esc(v.v1)+'</span>'+
         '<span class="scard-tr">'+esc(v.tr)+'</span><span class="scard-v2">geçmiş: '+esc(v.v2)+'</span></div>'+
-        v.ex.map((e,i)=>'<div class="sent"><span class="en"><span class="who">'+who[i]+'</span>'+esc(e.en)+'</span><div class="tr">'+esc(e.tr)+'</div></div>').join("")+
+        v.ex.map((e,i)=>'<div class="sent"><span class="en"><span class="who">'+who[i]+'</span>'+esc(e.en)+sayBtn(e.en)+'</span><div class="tr">'+esc(e.tr)+'</div></div>').join("")+
         '</div>').join(""):'<div class="empty">Eşleşen fiil yok.</div>');
     wireSearch("ss",val=>{st.sSearch=val;renderCumleler();});
     wireChips(cat=>{st.sCat=cat;renderCumleler();});
@@ -176,7 +184,7 @@
       (st.practice?"👁️ İngilizceyi göster":"🙈 Pratik: İngilizceyi gizle")+'</button></div>'+
       '<div class="'+(st.practice?"practice":"")+'" id="qwrap">'+
       speaking.map(g=>'<div class="section-title">'+esc(g.group)+'</div>'+
-        g.items.map(it=>'<div class="q"><div class="q-en">'+esc(it.en)+'</div><div class="q-tr">'+esc(it.tr)+'</div></div>').join("")
+        g.items.map(it=>'<div class="q"><div class="q-en">'+esc(it.en)+sayBtn(it.en)+'</div><div class="q-tr">'+esc(it.tr)+'</div></div>').join("")
       ).join("")+'</div>';
     document.getElementById("pt").onclick=()=>{st.practice=!st.practice;renderKonusma();};
     if(st.practice)document.querySelectorAll("#qwrap .q").forEach(q=>q.onclick=()=>q.classList.toggle("revealed"));

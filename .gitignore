@@ -1,0 +1,4 @@
+# yayın paketi (GitHub Actions node build-dist.js ile üretir)
+dist/
+# yerel Claude ayarları
+.claude/
